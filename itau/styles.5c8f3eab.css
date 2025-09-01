@@ -1,0 +1,6385 @@
+body {
+    margin: 0
+}
+
+body.modal-open {
+    overflow: hidden
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+
+.owl-carousel {
+    display: none;
+    width: 100%;
+    -webkit-tap-highlight-color: transparent;
+    position: relative;
+    z-index: 1
+}
+
+.owl-carousel .owl-stage {
+    position: relative;
+    -ms-touch-action: pan-Y;
+    touch-action: manipulation;
+    -moz-backface-visibility: hidden
+}
+
+.owl-carousel .owl-stage:after {
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 0
+}
+
+.owl-carousel .owl-stage-outer {
+    position: relative;
+    overflow: hidden;
+    -webkit-transform: translateZ(0)
+}
+
+.owl-carousel .owl-item,
+.owl-carousel .owl-wrapper {
+    -webkit-backface-visibility: hidden;
+    -moz-backface-visibility: hidden;
+    -ms-backface-visibility: hidden;
+    -webkit-transform: translateZ(0);
+    -moz-transform: translateZ(0);
+    -ms-transform: translateZ(0)
+}
+
+.owl-carousel .owl-item {
+    position: relative;
+    min-height: 1px;
+    float: left;
+    -webkit-backface-visibility: hidden;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none
+}
+
+.owl-carousel .owl-item img {
+    display: block;
+    width: 100%
+}
+
+.owl-carousel .owl-dots.disabled,
+.owl-carousel .owl-nav.disabled {
+    display: none
+}
+
+.owl-carousel .owl-dot,
+.owl-carousel .owl-nav .owl-next,
+.owl-carousel .owl-nav .owl-prev {
+    cursor: pointer;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none
+}
+
+.owl-carousel .owl-nav button.owl-next,
+.owl-carousel .owl-nav button.owl-prev,
+.owl-carousel button.owl-dot {
+    background: none;
+    color: inherit;
+    border: none;
+    padding: 0 !important;
+    font: inherit
+}
+
+.owl-carousel.owl-loaded {
+    display: block;
+    width: 115%
+}
+
+@media screen and (max-width:768px) {
+    .owl-carousel.owl-loaded {
+        width: 100%
+    }
+}
+
+.owl-carousel.owl-loading {
+    opacity: 0;
+    display: block
+}
+
+.owl-carousel.owl-hidden {
+    opacity: 0
+}
+
+.owl-carousel.owl-refresh .owl-item {
+    visibility: hidden
+}
+
+.owl-carousel.owl-drag .owl-item {
+    touch-action: pan-y;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none
+}
+
+.owl-carousel.owl-grab {
+    cursor: move;
+    cursor: grab
+}
+
+.owl-carousel.owl-rtl {
+    direction: rtl
+}
+
+.owl-carousel.owl-rtl .owl-item {
+    float: right
+}
+
+.no-js .owl-carousel {
+    display: block
+}
+
+.owl-carousel .animated {
+    animation-duration: 1s;
+    animation-fill-mode: both
+}
+
+.owl-carousel .owl-animated-in {
+    z-index: 0
+}
+
+.owl-carousel .owl-animated-out {
+    z-index: 1
+}
+
+.owl-carousel .fadeOut {
+    animation-name: fadeOut
+}
+
+@keyframes fadeOut {
+    0% {
+        opacity: 1
+    }
+
+    to {
+        opacity: 0
+    }
+}
+
+.owl-theme .owl-nav {
+    margin-top: 10px;
+    text-align: center;
+    -webkit-tap-highlight-color: transparent
+}
+
+.owl-theme .owl-nav [class*=owl-] {
+    color: #fff;
+    font-size: 14px;
+    margin: 5px;
+    padding: 4px 7px;
+    background: #d6d6d6;
+    display: inline-block;
+    cursor: pointer;
+    border-radius: 3px
+}
+
+.owl-theme .owl-nav [class*=owl-]:hover {
+    background: #869791;
+    color: #fff;
+    text-decoration: none
+}
+
+.owl-theme .owl-nav .disabled {
+    opacity: .5;
+    cursor: default
+}
+
+.owl-theme .owl-nav.disabled + .owl-dots {
+    margin-top: 10px
+}
+
+.owl-theme .owl-dots {
+    text-align: center;
+    -webkit-tap-highlight-color: transparent
+}
+
+.owl-theme .owl-dots .owl-dot {
+    display: inline-block;
+    zoom: 1;
+    *display: inline
+}
+
+.owl-theme .owl-dots .owl-dot span {
+    width: 10px;
+    height: 10px;
+    margin: 5px 7px;
+    background: #d6d6d6;
+    display: block;
+    -webkit-backface-visibility: visible;
+    transition: opacity .2s ease;
+    border-radius: 30px
+}
+
+.owl-theme .owl-dots .owl-dot.active span,
+.owl-theme .owl-dots .owl-dot:hover span {
+    background: #869791
+}
+
+#owl-video .owl-video-wrapper {
+    position: relative;
+    height: auto !important
+}
+
+#owl-video .owl-video-play-icon {
+    position: absolute;
+    height: 192px;
+    width: 100%;
+    left: 0;
+    top: 0;
+    background: url(video-play.c29d5562.png) no-repeat 50%;
+    background-size: 28px 40px;
+    cursor: pointer;
+    z-index: 1;
+    -webkit-backface-visibility: hidden;
+    transition: transform .1s ease;
+    transform-origin: center
+}
+
+@media (max-width:767.98px) {
+    #owl-video .owl-video-play-icon {
+        background-size: 38px auto;
+        height: calc(100% - 50px)
+    }
+}
+
+#owl-video .owl-video-play-icon:hover {
+    transform: scale(1.3)
+}
+
+#owl-video .owl-video-playing .owl-video-play-icon,
+#owl-video .owl-video-playing .owl-video-tn {
+    display: none
+}
+
+#owl-video .owl-video-tn {
+    opacity: 0;
+    height: 100%;
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    transition: opacity .4s ease
+}
+
+#owl-video .owl-video-frame {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    width: 100%
+}
+
+#personal-bank {
+    padding-bottom: 0;
+    background-color: #fff;
+    color: #262220;
+    font-size: 16px;
+    font-family: ItauText, sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden
+}
+
+#personal-bank *,
+#personal-bank :after,
+#personal-bank :before {
+    box-sizing: border-box
+}
+
+#personal-bank img {
+    max-width: 100%;
+    height: auto
+}
+
+#personal-bank a {
+    color: #ec7000;
+    text-decoration: none
+}
+
+#personal-bank a:hover {
+    text-decoration: underline
+}
+
+#personal-bank h1,
+#personal-bank h2,
+#personal-bank h3,
+#personal-bank h4,
+#personal-bank h5,
+#personal-bank h6 {
+    margin-top: 0;
+    margin-bottom: .5rem
+}
+
+#personal-bank p {
+    margin-top: 0;
+    margin-bottom: 1rem
+}
+
+#personal-bank .container,
+#personal-bank .container-fluid,
+#personal-bank .container-lg,
+#personal-bank .container-md,
+#personal-bank .container-sm,
+#personal-bank .container-xl {
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto
+}
+
+@media (min-width:576px) {
+
+    #personal-bank .container,
+    #personal-bank .container-sm {
+        max-width: 540px
+    }
+}
+
+@media (min-width:768px) {
+
+    #personal-bank .container,
+    #personal-bank .container-md,
+    #personal-bank .container-sm {
+        max-width: 720px
+    }
+}
+
+@media (min-width:992px) {
+
+    #personal-bank .container,
+    #personal-bank .container-lg,
+    #personal-bank .container-md,
+    #personal-bank .container-sm {
+        max-width: 960px
+    }
+}
+
+@media (min-width:1200px) {
+
+    #personal-bank .container,
+    #personal-bank .container-lg,
+    #personal-bank .container-md,
+    #personal-bank .container-sm,
+    #personal-bank .container-xl {
+        max-width: 1140px
+    }
+}
+
+#personal-bank .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px
+}
+
+#personal-bank .no-gutters {
+    margin-right: 0;
+    margin-left: 0
+}
+
+#personal-bank .no-gutters > .col,
+#personal-bank .no-gutters > [class*=col-] {
+    padding-right: 0;
+    padding-left: 0
+}
+
+#personal-bank .col,
+#personal-bank .col-1,
+#personal-bank .col-2,
+#personal-bank .col-3,
+#personal-bank .col-4,
+#personal-bank .col-5,
+#personal-bank .col-6,
+#personal-bank .col-7,
+#personal-bank .col-8,
+#personal-bank .col-9,
+#personal-bank .col-10,
+#personal-bank .col-11,
+#personal-bank .col-12,
+#personal-bank .col-auto,
+#personal-bank .col-lg,
+#personal-bank .col-lg-1,
+#personal-bank .col-lg-2,
+#personal-bank .col-lg-3,
+#personal-bank .col-lg-4,
+#personal-bank .col-lg-5,
+#personal-bank .col-lg-6,
+#personal-bank .col-lg-7,
+#personal-bank .col-lg-8,
+#personal-bank .col-lg-9,
+#personal-bank .col-lg-10,
+#personal-bank .col-lg-11,
+#personal-bank .col-lg-12,
+#personal-bank .col-lg-auto,
+#personal-bank .col-md,
+#personal-bank .col-md-1,
+#personal-bank .col-md-2,
+#personal-bank .col-md-3,
+#personal-bank .col-md-4,
+#personal-bank .col-md-5,
+#personal-bank .col-md-6,
+#personal-bank .col-md-7,
+#personal-bank .col-md-8,
+#personal-bank .col-md-9,
+#personal-bank .col-md-10,
+#personal-bank .col-md-11,
+#personal-bank .col-md-12,
+#personal-bank .col-md-auto,
+#personal-bank .col-sm,
+#personal-bank .col-sm-1,
+#personal-bank .col-sm-2,
+#personal-bank .col-sm-3,
+#personal-bank .col-sm-4,
+#personal-bank .col-sm-5,
+#personal-bank .col-sm-6,
+#personal-bank .col-sm-7,
+#personal-bank .col-sm-8,
+#personal-bank .col-sm-9,
+#personal-bank .col-sm-10,
+#personal-bank .col-sm-11,
+#personal-bank .col-sm-12,
+#personal-bank .col-sm-auto,
+#personal-bank .col-xl,
+#personal-bank .col-xl-1,
+#personal-bank .col-xl-2,
+#personal-bank .col-xl-3,
+#personal-bank .col-xl-4,
+#personal-bank .col-xl-5,
+#personal-bank .col-xl-6,
+#personal-bank .col-xl-7,
+#personal-bank .col-xl-8,
+#personal-bank .col-xl-9,
+#personal-bank .col-xl-10,
+#personal-bank .col-xl-11,
+#personal-bank .col-xl-12,
+#personal-bank .col-xl-auto {
+    position: relative;
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px
+}
+
+#personal-bank .col {
+    flex-basis: 0;
+    flex-grow: 1;
+    max-width: 100%
+}
+
+#personal-bank .row-cols-1 > * {
+    flex: 0 0 100%;
+    max-width: 100%
+}
+
+#personal-bank .row-cols-2 > * {
+    flex: 0 0 50%;
+    max-width: 50%
+}
+
+#personal-bank .row-cols-3 > * {
+    flex: 0 0 33.3333333333%;
+    max-width: 33.3333333333%
+}
+
+#personal-bank .row-cols-4 > * {
+    flex: 0 0 25%;
+    max-width: 25%
+}
+
+#personal-bank .row-cols-5 > * {
+    flex: 0 0 20%;
+    max-width: 20%
+}
+
+#personal-bank .row-cols-6 > * {
+    flex: 0 0 16.6666666667%;
+    max-width: 16.6666666667%
+}
+
+#personal-bank .col-auto {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 100%
+}
+
+#personal-bank .col-1 {
+    flex: 0 0 8.3333333333%;
+    max-width: 8.3333333333%
+}
+
+#personal-bank .col-2 {
+    flex: 0 0 16.6666666667%;
+    max-width: 16.6666666667%
+}
+
+#personal-bank .col-3 {
+    flex: 0 0 25%;
+    max-width: 25%
+}
+
+#personal-bank .col-4 {
+    flex: 0 0 33.3333333333%;
+    max-width: 33.3333333333%
+}
+
+#personal-bank .col-5 {
+    flex: 0 0 41.6666666667%;
+    max-width: 41.6666666667%
+}
+
+#personal-bank .col-6 {
+    flex: 0 0 50%;
+    max-width: 50%
+}
+
+#personal-bank .col-7 {
+    flex: 0 0 58.3333333333%;
+    max-width: 58.3333333333%
+}
+
+#personal-bank .col-8 {
+    flex: 0 0 66.6666666667%;
+    max-width: 66.6666666667%
+}
+
+#personal-bank .col-9 {
+    flex: 0 0 75%;
+    max-width: 75%
+}
+
+#personal-bank .col-10 {
+    flex: 0 0 83.3333333333%;
+    max-width: 83.3333333333%
+}
+
+#personal-bank .col-11 {
+    flex: 0 0 91.6666666667%;
+    max-width: 91.6666666667%
+}
+
+#personal-bank .col-12 {
+    flex: 0 0 100%;
+    max-width: 100%
+}
+
+#personal-bank .order-first {
+    order: -1
+}
+
+#personal-bank .order-last {
+    order: 13
+}
+
+#personal-bank .order-0 {
+    order: 0
+}
+
+#personal-bank .order-1 {
+    order: 1
+}
+
+#personal-bank .order-2 {
+    order: 2
+}
+
+#personal-bank .order-3 {
+    order: 3
+}
+
+#personal-bank .order-4 {
+    order: 4
+}
+
+#personal-bank .order-5 {
+    order: 5
+}
+
+#personal-bank .order-6 {
+    order: 6
+}
+
+#personal-bank .order-7 {
+    order: 7
+}
+
+#personal-bank .order-8 {
+    order: 8
+}
+
+#personal-bank .order-9 {
+    order: 9
+}
+
+#personal-bank .order-10 {
+    order: 10
+}
+
+#personal-bank .order-11 {
+    order: 11
+}
+
+#personal-bank .order-12 {
+    order: 12
+}
+
+#personal-bank .offset-1 {
+    margin-left: 8.3333333333%
+}
+
+#personal-bank .offset-2 {
+    margin-left: 16.6666666667%
+}
+
+#personal-bank .offset-3 {
+    margin-left: 25%
+}
+
+#personal-bank .offset-4 {
+    margin-left: 33.3333333333%
+}
+
+#personal-bank .offset-5 {
+    margin-left: 41.6666666667%
+}
+
+#personal-bank .offset-6 {
+    margin-left: 50%
+}
+
+#personal-bank .offset-7 {
+    margin-left: 58.3333333333%
+}
+
+#personal-bank .offset-8 {
+    margin-left: 66.6666666667%
+}
+
+#personal-bank .offset-9 {
+    margin-left: 75%
+}
+
+#personal-bank .offset-10 {
+    margin-left: 83.3333333333%
+}
+
+#personal-bank .offset-11 {
+    margin-left: 91.6666666667%
+}
+
+@media (min-width:576px) {
+    #personal-bank .col-sm {
+        flex-basis: 0;
+        flex-grow: 1;
+        max-width: 100%
+    }
+
+    #personal-bank .row-cols-sm-1 > * {
+        flex: 0 0 100%;
+        max-width: 100%
+    }
+
+    #personal-bank .row-cols-sm-2 > * {
+        flex: 0 0 50%;
+        max-width: 50%
+    }
+
+    #personal-bank .row-cols-sm-3 > * {
+        flex: 0 0 33.3333333333%;
+        max-width: 33.3333333333%
+    }
+
+    #personal-bank .row-cols-sm-4 > * {
+        flex: 0 0 25%;
+        max-width: 25%
+    }
+
+    #personal-bank .row-cols-sm-5 > * {
+        flex: 0 0 20%;
+        max-width: 20%
+    }
+
+    #personal-bank .row-cols-sm-6 > * {
+        flex: 0 0 16.6666666667%;
+        max-width: 16.6666666667%
+    }
+
+    #personal-bank .col-sm-auto {
+        flex: 0 0 auto;
+        width: auto;
+        max-width: 100%
+    }
+
+    #personal-bank .col-sm-1 {
+        flex: 0 0 8.3333333333%;
+        max-width: 8.3333333333%
+    }
+
+    #personal-bank .col-sm-2 {
+        flex: 0 0 16.6666666667%;
+        max-width: 16.6666666667%
+    }
+
+    #personal-bank .col-sm-3 {
+        flex: 0 0 25%;
+        max-width: 25%
+    }
+
+    #personal-bank .col-sm-4 {
+        flex: 0 0 33.3333333333%;
+        max-width: 33.3333333333%
+    }
+
+    #personal-bank .col-sm-5 {
+        flex: 0 0 41.6666666667%;
+        max-width: 41.6666666667%
+    }
+
+    #personal-bank .col-sm-6 {
+        flex: 0 0 50%;
+        max-width: 50%
+    }
+
+    #personal-bank .col-sm-7 {
+        flex: 0 0 58.3333333333%;
+        max-width: 58.3333333333%
+    }
+
+    #personal-bank .col-sm-8 {
+        flex: 0 0 66.6666666667%;
+        max-width: 66.6666666667%
+    }
+
+    #personal-bank .col-sm-9 {
+        flex: 0 0 75%;
+        max-width: 75%
+    }
+
+    #personal-bank .col-sm-10 {
+        flex: 0 0 83.3333333333%;
+        max-width: 83.3333333333%
+    }
+
+    #personal-bank .col-sm-11 {
+        flex: 0 0 91.6666666667%;
+        max-width: 91.6666666667%
+    }
+
+    #personal-bank .col-sm-12 {
+        flex: 0 0 100%;
+        max-width: 100%
+    }
+
+    #personal-bank .order-sm-first {
+        order: -1
+    }
+
+    #personal-bank .order-sm-last {
+        order: 13
+    }
+
+    #personal-bank .order-sm-0 {
+        order: 0
+    }
+
+    #personal-bank .order-sm-1 {
+        order: 1
+    }
+
+    #personal-bank .order-sm-2 {
+        order: 2
+    }
+
+    #personal-bank .order-sm-3 {
+        order: 3
+    }
+
+    #personal-bank .order-sm-4 {
+        order: 4
+    }
+
+    #personal-bank .order-sm-5 {
+        order: 5
+    }
+
+    #personal-bank .order-sm-6 {
+        order: 6
+    }
+
+    #personal-bank .order-sm-7 {
+        order: 7
+    }
+
+    #personal-bank .order-sm-8 {
+        order: 8
+    }
+
+    #personal-bank .order-sm-9 {
+        order: 9
+    }
+
+    #personal-bank .order-sm-10 {
+        order: 10
+    }
+
+    #personal-bank .order-sm-11 {
+        order: 11
+    }
+
+    #personal-bank .order-sm-12 {
+        order: 12
+    }
+
+    #personal-bank .offset-sm-0 {
+        margin-left: 0
+    }
+
+    #personal-bank .offset-sm-1 {
+        margin-left: 8.3333333333%
+    }
+
+    #personal-bank .offset-sm-2 {
+        margin-left: 16.6666666667%
+    }
+
+    #personal-bank .offset-sm-3 {
+        margin-left: 25%
+    }
+
+    #personal-bank .offset-sm-4 {
+        margin-left: 33.3333333333%
+    }
+
+    #personal-bank .offset-sm-5 {
+        margin-left: 41.6666666667%
+    }
+
+    #personal-bank .offset-sm-6 {
+        margin-left: 50%
+    }
+
+    #personal-bank .offset-sm-7 {
+        margin-left: 58.3333333333%
+    }
+
+    #personal-bank .offset-sm-8 {
+        margin-left: 66.6666666667%
+    }
+
+    #personal-bank .offset-sm-9 {
+        margin-left: 75%
+    }
+
+    #personal-bank .offset-sm-10 {
+        margin-left: 83.3333333333%
+    }
+
+    #personal-bank .offset-sm-11 {
+        margin-left: 91.6666666667%
+    }
+}
+
+@media (min-width:768px) {
+    #personal-bank .col-md {
+        flex-basis: 0;
+        flex-grow: 1;
+        max-width: 100%
+    }
+
+    #personal-bank .row-cols-md-1 > * {
+        flex: 0 0 100%;
+        max-width: 100%
+    }
+
+    #personal-bank .row-cols-md-2 > * {
+        flex: 0 0 50%;
+        max-width: 50%
+    }
+
+    #personal-bank .row-cols-md-3 > * {
+        flex: 0 0 33.3333333333%;
+        max-width: 33.3333333333%
+    }
+
+    #personal-bank .row-cols-md-4 > * {
+        flex: 0 0 25%;
+        max-width: 25%
+    }
+
+    #personal-bank .row-cols-md-5 > * {
+        flex: 0 0 20%;
+        max-width: 20%
+    }
+
+    #personal-bank .row-cols-md-6 > * {
+        flex: 0 0 16.6666666667%;
+        max-width: 16.6666666667%
+    }
+
+    #personal-bank .col-md-auto {
+        flex: 0 0 auto;
+        width: auto;
+        max-width: 100%
+    }
+
+    #personal-bank .col-md-1 {
+        flex: 0 0 8.3333333333%;
+        max-width: 8.3333333333%
+    }
+
+    #personal-bank .col-md-2 {
+        flex: 0 0 16.6666666667%;
+        max-width: 16.6666666667%
+    }
+
+    #personal-bank .col-md-3 {
+        flex: 0 0 25%;
+        max-width: 25%
+    }
+
+    #personal-bank .col-md-4 {
+        flex: 0 0 33.3333333333%;
+        max-width: 33.3333333333%
+    }
+
+    #personal-bank .col-md-5 {
+        flex: 0 0 41.6666666667%;
+        max-width: 41.6666666667%
+    }
+
+    #personal-bank .col-md-6 {
+        flex: 0 0 50%;
+        max-width: 50%
+    }
+
+    #personal-bank .col-md-7 {
+        flex: 0 0 58.3333333333%;
+        max-width: 58.3333333333%
+    }
+
+    #personal-bank .col-md-8 {
+        flex: 0 0 66.6666666667%;
+        max-width: 66.6666666667%
+    }
+
+    #personal-bank .col-md-9 {
+        flex: 0 0 75%;
+        max-width: 75%
+    }
+
+    #personal-bank .col-md-10 {
+        flex: 0 0 83.3333333333%;
+        max-width: 83.3333333333%
+    }
+
+    #personal-bank .col-md-11 {
+        flex: 0 0 91.6666666667%;
+        max-width: 91.6666666667%
+    }
+
+    #personal-bank .col-md-12 {
+        flex: 0 0 100%;
+        max-width: 100%
+    }
+
+    #personal-bank .order-md-first {
+        order: -1
+    }
+
+    #personal-bank .order-md-last {
+        order: 13
+    }
+
+    #personal-bank .order-md-0 {
+        order: 0
+    }
+
+    #personal-bank .order-md-1 {
+        order: 1
+    }
+
+    #personal-bank .order-md-2 {
+        order: 2
+    }
+
+    #personal-bank .order-md-3 {
+        order: 3
+    }
+
+    #personal-bank .order-md-4 {
+        order: 4
+    }
+
+    #personal-bank .order-md-5 {
+        order: 5
+    }
+
+    #personal-bank .order-md-6 {
+        order: 6
+    }
+
+    #personal-bank .order-md-7 {
+        order: 7
+    }
+
+    #personal-bank .order-md-8 {
+        order: 8
+    }
+
+    #personal-bank .order-md-9 {
+        order: 9
+    }
+
+    #personal-bank .order-md-10 {
+        order: 10
+    }
+
+    #personal-bank .order-md-11 {
+        order: 11
+    }
+
+    #personal-bank .order-md-12 {
+        order: 12
+    }
+
+    #personal-bank .offset-md-0 {
+        margin-left: 0
+    }
+
+    #personal-bank .offset-md-1 {
+        margin-left: 8.3333333333%
+    }
+
+    #personal-bank .offset-md-2 {
+        margin-left: 16.6666666667%
+    }
+
+    #personal-bank .offset-md-3 {
+        margin-left: 25%
+    }
+
+    #personal-bank .offset-md-4 {
+        margin-left: 33.3333333333%
+    }
+
+    #personal-bank .offset-md-5 {
+        margin-left: 41.6666666667%
+    }
+
+    #personal-bank .offset-md-6 {
+        margin-left: 50%
+    }
+
+    #personal-bank .offset-md-7 {
+        margin-left: 58.3333333333%
+    }
+
+    #personal-bank .offset-md-8 {
+        margin-left: 66.6666666667%
+    }
+
+    #personal-bank .offset-md-9 {
+        margin-left: 75%
+    }
+
+    #personal-bank .offset-md-10 {
+        margin-left: 83.3333333333%
+    }
+
+    #personal-bank .offset-md-11 {
+        margin-left: 91.6666666667%
+    }
+}
+
+@media (min-width:992px) {
+    #personal-bank .col-lg {
+        flex-basis: 0;
+        flex-grow: 1;
+        max-width: 100%
+    }
+
+    #personal-bank .row-cols-lg-1 > * {
+        flex: 0 0 100%;
+        max-width: 100%
+    }
+
+    #personal-bank .row-cols-lg-2 > * {
+        flex: 0 0 50%;
+        max-width: 50%
+    }
+
+    #personal-bank .row-cols-lg-3 > * {
+        flex: 0 0 33.3333333333%;
+        max-width: 33.3333333333%
+    }
+
+    #personal-bank .row-cols-lg-4 > * {
+        flex: 0 0 25%;
+        max-width: 25%
+    }
+
+    #personal-bank .row-cols-lg-5 > * {
+        flex: 0 0 20%;
+        max-width: 20%
+    }
+
+    #personal-bank .row-cols-lg-6 > * {
+        flex: 0 0 16.6666666667%;
+        max-width: 16.6666666667%
+    }
+
+    #personal-bank .col-lg-auto {
+        flex: 0 0 auto;
+        width: auto;
+        max-width: 100%
+    }
+
+    #personal-bank .col-lg-1 {
+        flex: 0 0 8.3333333333%;
+        max-width: 8.3333333333%
+    }
+
+    #personal-bank .col-lg-2 {
+        flex: 0 0 16.6666666667%;
+        max-width: 16.6666666667%
+    }
+
+    #personal-bank .col-lg-3 {
+        flex: 0 0 25%;
+        max-width: 25%
+    }
+
+    #personal-bank .col-lg-4 {
+        flex: 0 0 33.3333333333%;
+        max-width: 33.3333333333%
+    }
+
+    #personal-bank .col-lg-5 {
+        flex: 0 0 41.6666666667%;
+        max-width: 41.6666666667%
+    }
+
+    #personal-bank .col-lg-6 {
+        flex: 0 0 50%;
+        max-width: 50%
+    }
+
+    #personal-bank .col-lg-7 {
+        flex: 0 0 58.3333333333%;
+        max-width: 58.3333333333%
+    }
+
+    #personal-bank .col-lg-8 {
+        flex: 0 0 66.6666666667%;
+        max-width: 66.6666666667%
+    }
+
+    #personal-bank .col-lg-9 {
+        flex: 0 0 75%;
+        max-width: 75%
+    }
+
+    #personal-bank .col-lg-10 {
+        flex: 0 0 83.3333333333%;
+        max-width: 83.3333333333%
+    }
+
+    #personal-bank .col-lg-11 {
+        flex: 0 0 91.6666666667%;
+        max-width: 91.6666666667%
+    }
+
+    #personal-bank .col-lg-12 {
+        flex: 0 0 100%;
+        max-width: 100%
+    }
+
+    #personal-bank .order-lg-first {
+        order: -1
+    }
+
+    #personal-bank .order-lg-last {
+        order: 13
+    }
+
+    #personal-bank .order-lg-0 {
+        order: 0
+    }
+
+    #personal-bank .order-lg-1 {
+        order: 1
+    }
+
+    #personal-bank .order-lg-2 {
+        order: 2
+    }
+
+    #personal-bank .order-lg-3 {
+        order: 3
+    }
+
+    #personal-bank .order-lg-4 {
+        order: 4
+    }
+
+    #personal-bank .order-lg-5 {
+        order: 5
+    }
+
+    #personal-bank .order-lg-6 {
+        order: 6
+    }
+
+    #personal-bank .order-lg-7 {
+        order: 7
+    }
+
+    #personal-bank .order-lg-8 {
+        order: 8
+    }
+
+    #personal-bank .order-lg-9 {
+        order: 9
+    }
+
+    #personal-bank .order-lg-10 {
+        order: 10
+    }
+
+    #personal-bank .order-lg-11 {
+        order: 11
+    }
+
+    #personal-bank .order-lg-12 {
+        order: 12
+    }
+
+    #personal-bank .offset-lg-0 {
+        margin-left: 0
+    }
+
+    #personal-bank .offset-lg-1 {
+        margin-left: 8.3333333333%
+    }
+
+    #personal-bank .offset-lg-2 {
+        margin-left: 16.6666666667%
+    }
+
+    #personal-bank .offset-lg-3 {
+        margin-left: 25%
+    }
+
+    #personal-bank .offset-lg-4 {
+        margin-left: 33.3333333333%
+    }
+
+    #personal-bank .offset-lg-5 {
+        margin-left: 41.6666666667%
+    }
+
+    #personal-bank .offset-lg-6 {
+        margin-left: 50%
+    }
+
+    #personal-bank .offset-lg-7 {
+        margin-left: 58.3333333333%
+    }
+
+    #personal-bank .offset-lg-8 {
+        margin-left: 66.6666666667%
+    }
+
+    #personal-bank .offset-lg-9 {
+        margin-left: 75%
+    }
+
+    #personal-bank .offset-lg-10 {
+        margin-left: 83.3333333333%
+    }
+
+    #personal-bank .offset-lg-11 {
+        margin-left: 91.6666666667%
+    }
+}
+
+@media (min-width:1200px) {
+    #personal-bank .col-xl {
+        flex-basis: 0;
+        flex-grow: 1;
+        max-width: 100%
+    }
+
+    #personal-bank .row-cols-xl-1 > * {
+        flex: 0 0 100%;
+        max-width: 100%
+    }
+
+    #personal-bank .row-cols-xl-2 > * {
+        flex: 0 0 50%;
+        max-width: 50%
+    }
+
+    #personal-bank .row-cols-xl-3 > * {
+        flex: 0 0 33.3333333333%;
+        max-width: 33.3333333333%
+    }
+
+    #personal-bank .row-cols-xl-4 > * {
+        flex: 0 0 25%;
+        max-width: 25%
+    }
+
+    #personal-bank .row-cols-xl-5 > * {
+        flex: 0 0 20%;
+        max-width: 20%
+    }
+
+    #personal-bank .row-cols-xl-6 > * {
+        flex: 0 0 16.6666666667%;
+        max-width: 16.6666666667%
+    }
+
+    #personal-bank .col-xl-auto {
+        flex: 0 0 auto;
+        width: auto;
+        max-width: 100%
+    }
+
+    #personal-bank .col-xl-1 {
+        flex: 0 0 8.3333333333%;
+        max-width: 8.3333333333%
+    }
+
+    #personal-bank .col-xl-2 {
+        flex: 0 0 16.6666666667%;
+        max-width: 16.6666666667%
+    }
+
+    #personal-bank .col-xl-3 {
+        flex: 0 0 25%;
+        max-width: 25%
+    }
+
+    #personal-bank .col-xl-4 {
+        flex: 0 0 33.3333333333%;
+        max-width: 33.3333333333%
+    }
+
+    #personal-bank .col-xl-5 {
+        flex: 0 0 41.6666666667%;
+        max-width: 41.6666666667%
+    }
+
+    #personal-bank .col-xl-6 {
+        flex: 0 0 50%;
+        max-width: 50%
+    }
+
+    #personal-bank .col-xl-7 {
+        flex: 0 0 58.3333333333%;
+        max-width: 58.3333333333%
+    }
+
+    #personal-bank .col-xl-8 {
+        flex: 0 0 66.6666666667%;
+        max-width: 66.6666666667%
+    }
+
+    #personal-bank .col-xl-9 {
+        flex: 0 0 75%;
+        max-width: 75%
+    }
+
+    #personal-bank .col-xl-10 {
+        flex: 0 0 83.3333333333%;
+        max-width: 83.3333333333%
+    }
+
+    #personal-bank .col-xl-11 {
+        flex: 0 0 91.6666666667%;
+        max-width: 91.6666666667%
+    }
+
+    #personal-bank .col-xl-12 {
+        flex: 0 0 100%;
+        max-width: 100%
+    }
+
+    #personal-bank .order-xl-first {
+        order: -1
+    }
+
+    #personal-bank .order-xl-last {
+        order: 13
+    }
+
+    #personal-bank .order-xl-0 {
+        order: 0
+    }
+
+    #personal-bank .order-xl-1 {
+        order: 1
+    }
+
+    #personal-bank .order-xl-2 {
+        order: 2
+    }
+
+    #personal-bank .order-xl-3 {
+        order: 3
+    }
+
+    #personal-bank .order-xl-4 {
+        order: 4
+    }
+
+    #personal-bank .order-xl-5 {
+        order: 5
+    }
+
+    #personal-bank .order-xl-6 {
+        order: 6
+    }
+
+    #personal-bank .order-xl-7 {
+        order: 7
+    }
+
+    #personal-bank .order-xl-8 {
+        order: 8
+    }
+
+    #personal-bank .order-xl-9 {
+        order: 9
+    }
+
+    #personal-bank .order-xl-10 {
+        order: 10
+    }
+
+    #personal-bank .order-xl-11 {
+        order: 11
+    }
+
+    #personal-bank .order-xl-12 {
+        order: 12
+    }
+
+    #personal-bank .offset-xl-0 {
+        margin-left: 0
+    }
+
+    #personal-bank .offset-xl-1 {
+        margin-left: 8.3333333333%
+    }
+
+    #personal-bank .offset-xl-2 {
+        margin-left: 16.6666666667%
+    }
+
+    #personal-bank .offset-xl-3 {
+        margin-left: 25%
+    }
+
+    #personal-bank .offset-xl-4 {
+        margin-left: 33.3333333333%
+    }
+
+    #personal-bank .offset-xl-5 {
+        margin-left: 41.6666666667%
+    }
+
+    #personal-bank .offset-xl-6 {
+        margin-left: 50%
+    }
+
+    #personal-bank .offset-xl-7 {
+        margin-left: 58.3333333333%
+    }
+
+    #personal-bank .offset-xl-8 {
+        margin-left: 66.6666666667%
+    }
+
+    #personal-bank .offset-xl-9 {
+        margin-left: 75%
+    }
+
+    #personal-bank .offset-xl-10 {
+        margin-left: 83.3333333333%
+    }
+
+    #personal-bank .offset-xl-11 {
+        margin-left: 91.6666666667%
+    }
+}
+
+#personal-bank .d-none {
+    display: none !important
+}
+
+#personal-bank .d-inline {
+    display: inline !important
+}
+
+#personal-bank .d-inline-block {
+    display: inline-block !important
+}
+
+#personal-bank .d-block {
+    display: block !important
+}
+
+#personal-bank .d-table {
+    display: table !important
+}
+
+#personal-bank .d-table-row {
+    display: table-row !important
+}
+
+#personal-bank .d-table-cell {
+    display: table-cell !important
+}
+
+#personal-bank .d-flex {
+    display: flex !important
+}
+
+#personal-bank .d-inline-flex {
+    display: inline-flex !important
+}
+
+@media (min-width:576px) {
+    #personal-bank .d-sm-none {
+        display: none !important
+    }
+
+    #personal-bank .d-sm-inline {
+        display: inline !important
+    }
+
+    #personal-bank .d-sm-inline-block {
+        display: inline-block !important
+    }
+
+    #personal-bank .d-sm-block {
+        display: block !important
+    }
+
+    #personal-bank .d-sm-table {
+        display: table !important
+    }
+
+    #personal-bank .d-sm-table-row {
+        display: table-row !important
+    }
+
+    #personal-bank .d-sm-table-cell {
+        display: table-cell !important
+    }
+
+    #personal-bank .d-sm-flex {
+        display: flex !important
+    }
+
+    #personal-bank .d-sm-inline-flex {
+        display: inline-flex !important
+    }
+}
+
+@media (min-width:768px) {
+    #personal-bank .d-md-none {
+        display: none !important
+    }
+
+    #personal-bank .d-md-inline {
+        display: inline !important
+    }
+
+    #personal-bank .d-md-inline-block {
+        display: inline-block !important
+    }
+
+    #personal-bank .d-md-block {
+        display: block !important
+    }
+
+    #personal-bank .d-md-table {
+        display: table !important
+    }
+
+    #personal-bank .d-md-table-row {
+        display: table-row !important
+    }
+
+    #personal-bank .d-md-table-cell {
+        display: table-cell !important
+    }
+
+    #personal-bank .d-md-flex {
+        display: flex !important
+    }
+
+    #personal-bank .d-md-inline-flex {
+        display: inline-flex !important
+    }
+}
+
+@media (min-width:992px) {
+    #personal-bank .d-lg-none {
+        display: none !important
+    }
+
+    #personal-bank .d-lg-inline {
+        display: inline !important
+    }
+
+    #personal-bank .d-lg-inline-block {
+        display: inline-block !important
+    }
+
+    #personal-bank .d-lg-block {
+        display: block !important
+    }
+
+    #personal-bank .d-lg-table {
+        display: table !important
+    }
+
+    #personal-bank .d-lg-table-row {
+        display: table-row !important
+    }
+
+    #personal-bank .d-lg-table-cell {
+        display: table-cell !important
+    }
+
+    #personal-bank .d-lg-flex {
+        display: flex !important
+    }
+
+    #personal-bank .d-lg-inline-flex {
+        display: inline-flex !important
+    }
+}
+
+@media (min-width:1200px) {
+    #personal-bank .d-xl-none {
+        display: none !important
+    }
+
+    #personal-bank .d-xl-inline {
+        display: inline !important
+    }
+
+    #personal-bank .d-xl-inline-block {
+        display: inline-block !important
+    }
+
+    #personal-bank .d-xl-block {
+        display: block !important
+    }
+
+    #personal-bank .d-xl-table {
+        display: table !important
+    }
+
+    #personal-bank .d-xl-table-row {
+        display: table-row !important
+    }
+
+    #personal-bank .d-xl-table-cell {
+        display: table-cell !important
+    }
+
+    #personal-bank .d-xl-flex {
+        display: flex !important
+    }
+
+    #personal-bank .d-xl-inline-flex {
+        display: inline-flex !important
+    }
+}
+
+@media print {
+    #personal-bank .d-print-none {
+        display: none !important
+    }
+
+    #personal-bank .d-print-inline {
+        display: inline !important
+    }
+
+    #personal-bank .d-print-inline-block {
+        display: inline-block !important
+    }
+
+    #personal-bank .d-print-block {
+        display: block !important
+    }
+
+    #personal-bank .d-print-table {
+        display: table !important
+    }
+
+    #personal-bank .d-print-table-row {
+        display: table-row !important
+    }
+
+    #personal-bank .d-print-table-cell {
+        display: table-cell !important
+    }
+
+    #personal-bank .d-print-flex {
+        display: flex !important
+    }
+
+    #personal-bank .d-print-inline-flex {
+        display: inline-flex !important
+    }
+}
+
+#personal-bank .flex-row {
+    flex-direction: row !important
+}
+
+#personal-bank .flex-column {
+    flex-direction: column !important
+}
+
+#personal-bank .flex-row-reverse {
+    flex-direction: row-reverse !important
+}
+
+#personal-bank .flex-column-reverse {
+    flex-direction: column-reverse !important
+}
+
+#personal-bank .flex-wrap {
+    flex-wrap: wrap !important
+}
+
+#personal-bank .flex-nowrap {
+    flex-wrap: nowrap !important
+}
+
+#personal-bank .flex-wrap-reverse {
+    flex-wrap: wrap-reverse !important
+}
+
+#personal-bank .flex-fill {
+    flex: 1 1 auto !important
+}
+
+#personal-bank .flex-grow-0 {
+    flex-grow: 0 !important
+}
+
+#personal-bank .flex-grow-1 {
+    flex-grow: 1 !important
+}
+
+#personal-bank .flex-shrink-0 {
+    flex-shrink: 0 !important
+}
+
+#personal-bank .flex-shrink-1 {
+    flex-shrink: 1 !important
+}
+
+#personal-bank .justify-content-start {
+    justify-content: flex-start !important
+}
+
+#personal-bank .justify-content-end {
+    justify-content: flex-end !important
+}
+
+#personal-bank .justify-content-center {
+    justify-content: center !important
+}
+
+#personal-bank .justify-content-between {
+    justify-content: space-between !important
+}
+
+#personal-bank .justify-content-around {
+    justify-content: space-around !important
+}
+
+#personal-bank .align-items-start {
+    align-items: flex-start !important
+}
+
+#personal-bank .align-items-end {
+    align-items: flex-end !important
+}
+
+#personal-bank .align-items-center {
+    align-items: center !important
+}
+
+#personal-bank .align-items-baseline {
+    align-items: baseline !important
+}
+
+#personal-bank .align-items-stretch {
+    align-items: stretch !important
+}
+
+#personal-bank .align-content-start {
+    align-content: flex-start !important
+}
+
+#personal-bank .align-content-end {
+    align-content: flex-end !important
+}
+
+#personal-bank .align-content-center {
+    align-content: center !important
+}
+
+#personal-bank .align-content-between {
+    align-content: space-between !important
+}
+
+#personal-bank .align-content-around {
+    align-content: space-around !important
+}
+
+#personal-bank .align-content-stretch {
+    align-content: stretch !important
+}
+
+#personal-bank .align-self-auto {
+    align-self: auto !important
+}
+
+#personal-bank .align-self-start {
+    align-self: flex-start !important
+}
+
+#personal-bank .align-self-end {
+    align-self: flex-end !important
+}
+
+#personal-bank .align-self-center {
+    align-self: center !important
+}
+
+#personal-bank .align-self-baseline {
+    align-self: baseline !important
+}
+
+#personal-bank .align-self-stretch {
+    align-self: stretch !important
+}
+
+@media (min-width:576px) {
+    #personal-bank .flex-sm-row {
+        flex-direction: row !important
+    }
+
+    #personal-bank .flex-sm-column {
+        flex-direction: column !important
+    }
+
+    #personal-bank .flex-sm-row-reverse {
+        flex-direction: row-reverse !important
+    }
+
+    #personal-bank .flex-sm-column-reverse {
+        flex-direction: column-reverse !important
+    }
+
+    #personal-bank .flex-sm-wrap {
+        flex-wrap: wrap !important
+    }
+
+    #personal-bank .flex-sm-nowrap {
+        flex-wrap: nowrap !important
+    }
+
+    #personal-bank .flex-sm-wrap-reverse {
+        flex-wrap: wrap-reverse !important
+    }
+
+    #personal-bank .flex-sm-fill {
+        flex: 1 1 auto !important
+    }
+
+    #personal-bank .flex-sm-grow-0 {
+        flex-grow: 0 !important
+    }
+
+    #personal-bank .flex-sm-grow-1 {
+        flex-grow: 1 !important
+    }
+
+    #personal-bank .flex-sm-shrink-0 {
+        flex-shrink: 0 !important
+    }
+
+    #personal-bank .flex-sm-shrink-1 {
+        flex-shrink: 1 !important
+    }
+
+    #personal-bank .justify-content-sm-start {
+        justify-content: flex-start !important
+    }
+
+    #personal-bank .justify-content-sm-end {
+        justify-content: flex-end !important
+    }
+
+    #personal-bank .justify-content-sm-center {
+        justify-content: center !important
+    }
+
+    #personal-bank .justify-content-sm-between {
+        justify-content: space-between !important
+    }
+
+    #personal-bank .justify-content-sm-around {
+        justify-content: space-around !important
+    }
+
+    #personal-bank .align-items-sm-start {
+        align-items: flex-start !important
+    }
+
+    #personal-bank .align-items-sm-end {
+        align-items: flex-end !important
+    }
+
+    #personal-bank .align-items-sm-center {
+        align-items: center !important
+    }
+
+    #personal-bank .align-items-sm-baseline {
+        align-items: baseline !important
+    }
+
+    #personal-bank .align-items-sm-stretch {
+        align-items: stretch !important
+    }
+
+    #personal-bank .align-content-sm-start {
+        align-content: flex-start !important
+    }
+
+    #personal-bank .align-content-sm-end {
+        align-content: flex-end !important
+    }
+
+    #personal-bank .align-content-sm-center {
+        align-content: center !important
+    }
+
+    #personal-bank .align-content-sm-between {
+        align-content: space-between !important
+    }
+
+    #personal-bank .align-content-sm-around {
+        align-content: space-around !important
+    }
+
+    #personal-bank .align-content-sm-stretch {
+        align-content: stretch !important
+    }
+
+    #personal-bank .align-self-sm-auto {
+        align-self: auto !important
+    }
+
+    #personal-bank .align-self-sm-start {
+        align-self: flex-start !important
+    }
+
+    #personal-bank .align-self-sm-end {
+        align-self: flex-end !important
+    }
+
+    #personal-bank .align-self-sm-center {
+        align-self: center !important
+    }
+
+    #personal-bank .align-self-sm-baseline {
+        align-self: baseline !important
+    }
+
+    #personal-bank .align-self-sm-stretch {
+        align-self: stretch !important
+    }
+}
+
+@media (min-width:768px) {
+    #personal-bank .flex-md-row {
+        flex-direction: row !important
+    }
+
+    #personal-bank .flex-md-column {
+        flex-direction: column !important
+    }
+
+    #personal-bank .flex-md-row-reverse {
+        flex-direction: row-reverse !important
+    }
+
+    #personal-bank .flex-md-column-reverse {
+        flex-direction: column-reverse !important
+    }
+
+    #personal-bank .flex-md-wrap {
+        flex-wrap: wrap !important
+    }
+
+    #personal-bank .flex-md-nowrap {
+        flex-wrap: nowrap !important
+    }
+
+    #personal-bank .flex-md-wrap-reverse {
+        flex-wrap: wrap-reverse !important
+    }
+
+    #personal-bank .flex-md-fill {
+        flex: 1 1 auto !important
+    }
+
+    #personal-bank .flex-md-grow-0 {
+        flex-grow: 0 !important
+    }
+
+    #personal-bank .flex-md-grow-1 {
+        flex-grow: 1 !important
+    }
+
+    #personal-bank .flex-md-shrink-0 {
+        flex-shrink: 0 !important
+    }
+
+    #personal-bank .flex-md-shrink-1 {
+        flex-shrink: 1 !important
+    }
+
+    #personal-bank .justify-content-md-start {
+        justify-content: flex-start !important
+    }
+
+    #personal-bank .justify-content-md-end {
+        justify-content: flex-end !important
+    }
+
+    #personal-bank .justify-content-md-center {
+        justify-content: center !important
+    }
+
+    #personal-bank .justify-content-md-between {
+        justify-content: space-between !important
+    }
+
+    #personal-bank .justify-content-md-around {
+        justify-content: space-around !important
+    }
+
+    #personal-bank .align-items-md-start {
+        align-items: flex-start !important
+    }
+
+    #personal-bank .align-items-md-end {
+        align-items: flex-end !important
+    }
+
+    #personal-bank .align-items-md-center {
+        align-items: center !important
+    }
+
+    #personal-bank .align-items-md-baseline {
+        align-items: baseline !important
+    }
+
+    #personal-bank .align-items-md-stretch {
+        align-items: stretch !important
+    }
+
+    #personal-bank .align-content-md-start {
+        align-content: flex-start !important
+    }
+
+    #personal-bank .align-content-md-end {
+        align-content: flex-end !important
+    }
+
+    #personal-bank .align-content-md-center {
+        align-content: center !important
+    }
+
+    #personal-bank .align-content-md-between {
+        align-content: space-between !important
+    }
+
+    #personal-bank .align-content-md-around {
+        align-content: space-around !important
+    }
+
+    #personal-bank .align-content-md-stretch {
+        align-content: stretch !important
+    }
+
+    #personal-bank .align-self-md-auto {
+        align-self: auto !important
+    }
+
+    #personal-bank .align-self-md-start {
+        align-self: flex-start !important
+    }
+
+    #personal-bank .align-self-md-end {
+        align-self: flex-end !important
+    }
+
+    #personal-bank .align-self-md-center {
+        align-self: center !important
+    }
+
+    #personal-bank .align-self-md-baseline {
+        align-self: baseline !important
+    }
+
+    #personal-bank .align-self-md-stretch {
+        align-self: stretch !important
+    }
+}
+
+@media (min-width:992px) {
+    #personal-bank .flex-lg-row {
+        flex-direction: row !important
+    }
+
+    #personal-bank .flex-lg-column {
+        flex-direction: column !important
+    }
+
+    #personal-bank .flex-lg-row-reverse {
+        flex-direction: row-reverse !important
+    }
+
+    #personal-bank .flex-lg-column-reverse {
+        flex-direction: column-reverse !important
+    }
+
+    #personal-bank .flex-lg-wrap {
+        flex-wrap: wrap !important
+    }
+
+    #personal-bank .flex-lg-nowrap {
+        flex-wrap: nowrap !important
+    }
+
+    #personal-bank .flex-lg-wrap-reverse {
+        flex-wrap: wrap-reverse !important
+    }
+
+    #personal-bank .flex-lg-fill {
+        flex: 1 1 auto !important
+    }
+
+    #personal-bank .flex-lg-grow-0 {
+        flex-grow: 0 !important
+    }
+
+    #personal-bank .flex-lg-grow-1 {
+        flex-grow: 1 !important
+    }
+
+    #personal-bank .flex-lg-shrink-0 {
+        flex-shrink: 0 !important
+    }
+
+    #personal-bank .flex-lg-shrink-1 {
+        flex-shrink: 1 !important
+    }
+
+    #personal-bank .justify-content-lg-start {
+        justify-content: flex-start !important
+    }
+
+    #personal-bank .justify-content-lg-end {
+        justify-content: flex-end !important
+    }
+
+    #personal-bank .justify-content-lg-center {
+        justify-content: center !important
+    }
+
+    #personal-bank .justify-content-lg-between {
+        justify-content: space-between !important
+    }
+
+    #personal-bank .justify-content-lg-around {
+        justify-content: space-around !important
+    }
+
+    #personal-bank .align-items-lg-start {
+        align-items: flex-start !important
+    }
+
+    #personal-bank .align-items-lg-end {
+        align-items: flex-end !important
+    }
+
+    #personal-bank .align-items-lg-center {
+        align-items: center !important
+    }
+
+    #personal-bank .align-items-lg-baseline {
+        align-items: baseline !important
+    }
+
+    #personal-bank .align-items-lg-stretch {
+        align-items: stretch !important
+    }
+
+    #personal-bank .align-content-lg-start {
+        align-content: flex-start !important
+    }
+
+    #personal-bank .align-content-lg-end {
+        align-content: flex-end !important
+    }
+
+    #personal-bank .align-content-lg-center {
+        align-content: center !important
+    }
+
+    #personal-bank .align-content-lg-between {
+        align-content: space-between !important
+    }
+
+    #personal-bank .align-content-lg-around {
+        align-content: space-around !important
+    }
+
+    #personal-bank .align-content-lg-stretch {
+        align-content: stretch !important
+    }
+
+    #personal-bank .align-self-lg-auto {
+        align-self: auto !important
+    }
+
+    #personal-bank .align-self-lg-start {
+        align-self: flex-start !important
+    }
+
+    #personal-bank .align-self-lg-end {
+        align-self: flex-end !important
+    }
+
+    #personal-bank .align-self-lg-center {
+        align-self: center !important
+    }
+
+    #personal-bank .align-self-lg-baseline {
+        align-self: baseline !important
+    }
+
+    #personal-bank .align-self-lg-stretch {
+        align-self: stretch !important
+    }
+}
+
+@media (min-width:1200px) {
+    #personal-bank .flex-xl-row {
+        flex-direction: row !important
+    }
+
+    #personal-bank .flex-xl-column {
+        flex-direction: column !important
+    }
+
+    #personal-bank .flex-xl-row-reverse {
+        flex-direction: row-reverse !important
+    }
+
+    #personal-bank .flex-xl-column-reverse {
+        flex-direction: column-reverse !important
+    }
+
+    #personal-bank .flex-xl-wrap {
+        flex-wrap: wrap !important
+    }
+
+    #personal-bank .flex-xl-nowrap {
+        flex-wrap: nowrap !important
+    }
+
+    #personal-bank .flex-xl-wrap-reverse {
+        flex-wrap: wrap-reverse !important
+    }
+
+    #personal-bank .flex-xl-fill {
+        flex: 1 1 auto !important
+    }
+
+    #personal-bank .flex-xl-grow-0 {
+        flex-grow: 0 !important
+    }
+
+    #personal-bank .flex-xl-grow-1 {
+        flex-grow: 1 !important
+    }
+
+    #personal-bank .flex-xl-shrink-0 {
+        flex-shrink: 0 !important
+    }
+
+    #personal-bank .flex-xl-shrink-1 {
+        flex-shrink: 1 !important
+    }
+
+    #personal-bank .justify-content-xl-start {
+        justify-content: flex-start !important
+    }
+
+    #personal-bank .justify-content-xl-end {
+        justify-content: flex-end !important
+    }
+
+    #personal-bank .justify-content-xl-center {
+        justify-content: center !important
+    }
+
+    #personal-bank .justify-content-xl-between {
+        justify-content: space-between !important
+    }
+
+    #personal-bank .justify-content-xl-around {
+        justify-content: space-around !important
+    }
+
+    #personal-bank .align-items-xl-start {
+        align-items: flex-start !important
+    }
+
+    #personal-bank .align-items-xl-end {
+        align-items: flex-end !important
+    }
+
+    #personal-bank .align-items-xl-center {
+        align-items: center !important
+    }
+
+    #personal-bank .align-items-xl-baseline {
+        align-items: baseline !important
+    }
+
+    #personal-bank .align-items-xl-stretch {
+        align-items: stretch !important
+    }
+
+    #personal-bank .align-content-xl-start {
+        align-content: flex-start !important
+    }
+
+    #personal-bank .align-content-xl-end {
+        align-content: flex-end !important
+    }
+
+    #personal-bank .align-content-xl-center {
+        align-content: center !important
+    }
+
+    #personal-bank .align-content-xl-between {
+        align-content: space-between !important
+    }
+
+    #personal-bank .align-content-xl-around {
+        align-content: space-around !important
+    }
+
+    #personal-bank .align-content-xl-stretch {
+        align-content: stretch !important
+    }
+
+    #personal-bank .align-self-xl-auto {
+        align-self: auto !important
+    }
+
+    #personal-bank .align-self-xl-start {
+        align-self: flex-start !important
+    }
+
+    #personal-bank .align-self-xl-end {
+        align-self: flex-end !important
+    }
+
+    #personal-bank .align-self-xl-center {
+        align-self: center !important
+    }
+
+    #personal-bank .align-self-xl-baseline {
+        align-self: baseline !important
+    }
+
+    #personal-bank .align-self-xl-stretch {
+        align-self: stretch !important
+    }
+}
+
+#personal-bank .m-0 {
+    margin: 0 !important
+}
+
+#personal-bank .mt-0,
+#personal-bank .my-0 {
+    margin-top: 0 !important
+}
+
+#personal-bank .mr-0,
+#personal-bank .mx-0 {
+    margin-right: 0 !important
+}
+
+#personal-bank .mb-0,
+#personal-bank .my-0 {
+    margin-bottom: 0 !important
+}
+
+#personal-bank .ml-0,
+#personal-bank .mx-0 {
+    margin-left: 0 !important
+}
+
+#personal-bank .m-1 {
+    margin: .25rem !important
+}
+
+#personal-bank .mt-1,
+#personal-bank .my-1 {
+    margin-top: .25rem !important
+}
+
+#personal-bank .mr-1,
+#personal-bank .mx-1 {
+    margin-right: .25rem !important
+}
+
+#personal-bank .mb-1,
+#personal-bank .my-1 {
+    margin-bottom: .25rem !important
+}
+
+#personal-bank .ml-1,
+#personal-bank .mx-1 {
+    margin-left: .25rem !important
+}
+
+#personal-bank .m-2 {
+    margin: .5rem !important
+}
+
+#personal-bank .mt-2,
+#personal-bank .my-2 {
+    margin-top: .5rem !important
+}
+
+#personal-bank .mr-2,
+#personal-bank .mx-2 {
+    margin-right: .5rem !important
+}
+
+#personal-bank .mb-2,
+#personal-bank .my-2 {
+    margin-bottom: .5rem !important
+}
+
+#personal-bank .ml-2,
+#personal-bank .mx-2 {
+    margin-left: .5rem !important
+}
+
+#personal-bank .m-3 {
+    margin: 1rem !important
+}
+
+#personal-bank .mt-3,
+#personal-bank .my-3 {
+    margin-top: 1rem !important
+}
+
+#personal-bank .mr-3,
+#personal-bank .mx-3 {
+    margin-right: 1rem !important
+}
+
+#personal-bank .mb-3,
+#personal-bank .my-3 {
+    margin-bottom: 1rem !important
+}
+
+#personal-bank .ml-3,
+#personal-bank .mx-3 {
+    margin-left: 1rem !important
+}
+
+#personal-bank .m-4 {
+    margin: 1.5rem !important
+}
+
+#personal-bank .mt-4,
+#personal-bank .my-4 {
+    margin-top: 1.5rem !important
+}
+
+#personal-bank .mr-4,
+#personal-bank .mx-4 {
+    margin-right: 1.5rem !important
+}
+
+#personal-bank .mb-4,
+#personal-bank .my-4 {
+    margin-bottom: 1.5rem !important
+}
+
+#personal-bank .ml-4,
+#personal-bank .mx-4 {
+    margin-left: 1.5rem !important
+}
+
+#personal-bank .m-5 {
+    margin: 3rem !important
+}
+
+#personal-bank .mt-5,
+#personal-bank .my-5 {
+    margin-top: 3rem !important
+}
+
+#personal-bank .mr-5,
+#personal-bank .mx-5 {
+    margin-right: 3rem !important
+}
+
+#personal-bank .mb-5,
+#personal-bank .my-5 {
+    margin-bottom: 3rem !important
+}
+
+#personal-bank .ml-5,
+#personal-bank .mx-5 {
+    margin-left: 3rem !important
+}
+
+#personal-bank .p-0 {
+    padding: 0 !important
+}
+
+#personal-bank .pt-0,
+#personal-bank .py-0 {
+    padding-top: 0 !important
+}
+
+#personal-bank .pr-0,
+#personal-bank .px-0 {
+    padding-right: 0 !important
+}
+
+#personal-bank .pb-0,
+#personal-bank .py-0 {
+    padding-bottom: 0 !important
+}
+
+#personal-bank .pl-0,
+#personal-bank .px-0 {
+    padding-left: 0 !important
+}
+
+#personal-bank .p-1 {
+    padding: .25rem !important
+}
+
+#personal-bank .pt-1,
+#personal-bank .py-1 {
+    padding-top: .25rem !important
+}
+
+#personal-bank .pr-1,
+#personal-bank .px-1 {
+    padding-right: .25rem !important
+}
+
+#personal-bank .pb-1,
+#personal-bank .py-1 {
+    padding-bottom: .25rem !important
+}
+
+#personal-bank .pl-1,
+#personal-bank .px-1 {
+    padding-left: .25rem !important
+}
+
+#personal-bank .p-2 {
+    padding: .5rem !important
+}
+
+#personal-bank .pt-2,
+#personal-bank .py-2 {
+    padding-top: .5rem !important
+}
+
+#personal-bank .pr-2,
+#personal-bank .px-2 {
+    padding-right: .5rem !important
+}
+
+#personal-bank .pb-2,
+#personal-bank .py-2 {
+    padding-bottom: .5rem !important
+}
+
+#personal-bank .pl-2,
+#personal-bank .px-2 {
+    padding-left: .5rem !important
+}
+
+#personal-bank .p-3 {
+    padding: 1rem !important
+}
+
+#personal-bank .pt-3,
+#personal-bank .py-3 {
+    padding-top: 1rem !important
+}
+
+#personal-bank .pr-3,
+#personal-bank .px-3 {
+    padding-right: 1rem !important
+}
+
+#personal-bank .pb-3,
+#personal-bank .py-3 {
+    padding-bottom: 1rem !important
+}
+
+#personal-bank .pl-3,
+#personal-bank .px-3 {
+    padding-left: 1rem !important
+}
+
+#personal-bank .p-4 {
+    padding: 1.5rem !important
+}
+
+#personal-bank .pt-4,
+#personal-bank .py-4 {
+    padding-top: 1.5rem !important
+}
+
+#personal-bank .pr-4,
+#personal-bank .px-4 {
+    padding-right: 1.5rem !important
+}
+
+#personal-bank .pb-4,
+#personal-bank .py-4 {
+    padding-bottom: 1.5rem !important
+}
+
+#personal-bank .pl-4,
+#personal-bank .px-4 {
+    padding-left: 1.5rem !important
+}
+
+#personal-bank .p-5 {
+    padding: 3rem !important
+}
+
+#personal-bank .pt-5,
+#personal-bank .py-5 {
+    padding-top: 3rem !important
+}
+
+#personal-bank .pr-5,
+#personal-bank .px-5 {
+    padding-right: 3rem !important
+}
+
+#personal-bank .pb-5,
+#personal-bank .py-5 {
+    padding-bottom: 3rem !important
+}
+
+#personal-bank .pl-5,
+#personal-bank .px-5 {
+    padding-left: 3rem !important
+}
+
+#personal-bank .m-n1 {
+    margin: -.25rem !important
+}
+
+#personal-bank .mt-n1,
+#personal-bank .my-n1 {
+    margin-top: -.25rem !important
+}
+
+#personal-bank .mr-n1,
+#personal-bank .mx-n1 {
+    margin-right: -.25rem !important
+}
+
+#personal-bank .mb-n1,
+#personal-bank .my-n1 {
+    margin-bottom: -.25rem !important
+}
+
+#personal-bank .ml-n1,
+#personal-bank .mx-n1 {
+    margin-left: -.25rem !important
+}
+
+#personal-bank .m-n2 {
+    margin: -.5rem !important
+}
+
+#personal-bank .mt-n2,
+#personal-bank .my-n2 {
+    margin-top: -.5rem !important
+}
+
+#personal-bank .mr-n2,
+#personal-bank .mx-n2 {
+    margin-right: -.5rem !important
+}
+
+#personal-bank .mb-n2,
+#personal-bank .my-n2 {
+    margin-bottom: -.5rem !important
+}
+
+#personal-bank .ml-n2,
+#personal-bank .mx-n2 {
+    margin-left: -.5rem !important
+}
+
+#personal-bank .m-n3 {
+    margin: -1rem !important
+}
+
+#personal-bank .mt-n3,
+#personal-bank .my-n3 {
+    margin-top: -1rem !important
+}
+
+#personal-bank .mr-n3,
+#personal-bank .mx-n3 {
+    margin-right: -1rem !important
+}
+
+#personal-bank .mb-n3,
+#personal-bank .my-n3 {
+    margin-bottom: -1rem !important
+}
+
+#personal-bank .ml-n3,
+#personal-bank .mx-n3 {
+    margin-left: -1rem !important
+}
+
+#personal-bank .m-n4 {
+    margin: -1.5rem !important
+}
+
+#personal-bank .mt-n4,
+#personal-bank .my-n4 {
+    margin-top: -1.5rem !important
+}
+
+#personal-bank .mr-n4,
+#personal-bank .mx-n4 {
+    margin-right: -1.5rem !important
+}
+
+#personal-bank .mb-n4,
+#personal-bank .my-n4 {
+    margin-bottom: -1.5rem !important
+}
+
+#personal-bank .ml-n4,
+#personal-bank .mx-n4 {
+    margin-left: -1.5rem !important
+}
+
+#personal-bank .m-n5 {
+    margin: -3rem !important
+}
+
+#personal-bank .mt-n5,
+#personal-bank .my-n5 {
+    margin-top: -3rem !important
+}
+
+#personal-bank .mr-n5,
+#personal-bank .mx-n5 {
+    margin-right: -3rem !important
+}
+
+#personal-bank .mb-n5,
+#personal-bank .my-n5 {
+    margin-bottom: -3rem !important
+}
+
+#personal-bank .ml-n5,
+#personal-bank .mx-n5 {
+    margin-left: -3rem !important
+}
+
+#personal-bank .m-auto {
+    margin: auto !important
+}
+
+#personal-bank .mt-auto,
+#personal-bank .my-auto {
+    margin-top: auto !important
+}
+
+#personal-bank .mr-auto,
+#personal-bank .mx-auto {
+    margin-right: auto !important
+}
+
+#personal-bank .mb-auto,
+#personal-bank .my-auto {
+    margin-bottom: auto !important
+}
+
+#personal-bank .ml-auto,
+#personal-bank .mx-auto {
+    margin-left: auto !important
+}
+
+@media (min-width:576px) {
+    #personal-bank .m-sm-0 {
+        margin: 0 !important
+    }
+
+    #personal-bank .mt-sm-0,
+    #personal-bank .my-sm-0 {
+        margin-top: 0 !important
+    }
+
+    #personal-bank .mr-sm-0,
+    #personal-bank .mx-sm-0 {
+        margin-right: 0 !important
+    }
+
+    #personal-bank .mb-sm-0,
+    #personal-bank .my-sm-0 {
+        margin-bottom: 0 !important
+    }
+
+    #personal-bank .ml-sm-0,
+    #personal-bank .mx-sm-0 {
+        margin-left: 0 !important
+    }
+
+    #personal-bank .m-sm-1 {
+        margin: .25rem !important
+    }
+
+    #personal-bank .mt-sm-1,
+    #personal-bank .my-sm-1 {
+        margin-top: .25rem !important
+    }
+
+    #personal-bank .mr-sm-1,
+    #personal-bank .mx-sm-1 {
+        margin-right: .25rem !important
+    }
+
+    #personal-bank .mb-sm-1,
+    #personal-bank .my-sm-1 {
+        margin-bottom: .25rem !important
+    }
+
+    #personal-bank .ml-sm-1,
+    #personal-bank .mx-sm-1 {
+        margin-left: .25rem !important
+    }
+
+    #personal-bank .m-sm-2 {
+        margin: .5rem !important
+    }
+
+    #personal-bank .mt-sm-2,
+    #personal-bank .my-sm-2 {
+        margin-top: .5rem !important
+    }
+
+    #personal-bank .mr-sm-2,
+    #personal-bank .mx-sm-2 {
+        margin-right: .5rem !important
+    }
+
+    #personal-bank .mb-sm-2,
+    #personal-bank .my-sm-2 {
+        margin-bottom: .5rem !important
+    }
+
+    #personal-bank .ml-sm-2,
+    #personal-bank .mx-sm-2 {
+        margin-left: .5rem !important
+    }
+
+    #personal-bank .m-sm-3 {
+        margin: 1rem !important
+    }
+
+    #personal-bank .mt-sm-3,
+    #personal-bank .my-sm-3 {
+        margin-top: 1rem !important
+    }
+
+    #personal-bank .mr-sm-3,
+    #personal-bank .mx-sm-3 {
+        margin-right: 1rem !important
+    }
+
+    #personal-bank .mb-sm-3,
+    #personal-bank .my-sm-3 {
+        margin-bottom: 1rem !important
+    }
+
+    #personal-bank .ml-sm-3,
+    #personal-bank .mx-sm-3 {
+        margin-left: 1rem !important
+    }
+
+    #personal-bank .m-sm-4 {
+        margin: 1.5rem !important
+    }
+
+    #personal-bank .mt-sm-4,
+    #personal-bank .my-sm-4 {
+        margin-top: 1.5rem !important
+    }
+
+    #personal-bank .mr-sm-4,
+    #personal-bank .mx-sm-4 {
+        margin-right: 1.5rem !important
+    }
+
+    #personal-bank .mb-sm-4,
+    #personal-bank .my-sm-4 {
+        margin-bottom: 1.5rem !important
+    }
+
+    #personal-bank .ml-sm-4,
+    #personal-bank .mx-sm-4 {
+        margin-left: 1.5rem !important
+    }
+
+    #personal-bank .m-sm-5 {
+        margin: 3rem !important
+    }
+
+    #personal-bank .mt-sm-5,
+    #personal-bank .my-sm-5 {
+        margin-top: 3rem !important
+    }
+
+    #personal-bank .mr-sm-5,
+    #personal-bank .mx-sm-5 {
+        margin-right: 3rem !important
+    }
+
+    #personal-bank .mb-sm-5,
+    #personal-bank .my-sm-5 {
+        margin-bottom: 3rem !important
+    }
+
+    #personal-bank .ml-sm-5,
+    #personal-bank .mx-sm-5 {
+        margin-left: 3rem !important
+    }
+
+    #personal-bank .p-sm-0 {
+        padding: 0 !important
+    }
+
+    #personal-bank .pt-sm-0,
+    #personal-bank .py-sm-0 {
+        padding-top: 0 !important
+    }
+
+    #personal-bank .pr-sm-0,
+    #personal-bank .px-sm-0 {
+        padding-right: 0 !important
+    }
+
+    #personal-bank .pb-sm-0,
+    #personal-bank .py-sm-0 {
+        padding-bottom: 0 !important
+    }
+
+    #personal-bank .pl-sm-0,
+    #personal-bank .px-sm-0 {
+        padding-left: 0 !important
+    }
+
+    #personal-bank .p-sm-1 {
+        padding: .25rem !important
+    }
+
+    #personal-bank .pt-sm-1,
+    #personal-bank .py-sm-1 {
+        padding-top: .25rem !important
+    }
+
+    #personal-bank .pr-sm-1,
+    #personal-bank .px-sm-1 {
+        padding-right: .25rem !important
+    }
+
+    #personal-bank .pb-sm-1,
+    #personal-bank .py-sm-1 {
+        padding-bottom: .25rem !important
+    }
+
+    #personal-bank .pl-sm-1,
+    #personal-bank .px-sm-1 {
+        padding-left: .25rem !important
+    }
+
+    #personal-bank .p-sm-2 {
+        padding: .5rem !important
+    }
+
+    #personal-bank .pt-sm-2,
+    #personal-bank .py-sm-2 {
+        padding-top: .5rem !important
+    }
+
+    #personal-bank .pr-sm-2,
+    #personal-bank .px-sm-2 {
+        padding-right: .5rem !important
+    }
+
+    #personal-bank .pb-sm-2,
+    #personal-bank .py-sm-2 {
+        padding-bottom: .5rem !important
+    }
+
+    #personal-bank .pl-sm-2,
+    #personal-bank .px-sm-2 {
+        padding-left: .5rem !important
+    }
+
+    #personal-bank .p-sm-3 {
+        padding: 1rem !important
+    }
+
+    #personal-bank .pt-sm-3,
+    #personal-bank .py-sm-3 {
+        padding-top: 1rem !important
+    }
+
+    #personal-bank .pr-sm-3,
+    #personal-bank .px-sm-3 {
+        padding-right: 1rem !important
+    }
+
+    #personal-bank .pb-sm-3,
+    #personal-bank .py-sm-3 {
+        padding-bottom: 1rem !important
+    }
+
+    #personal-bank .pl-sm-3,
+    #personal-bank .px-sm-3 {
+        padding-left: 1rem !important
+    }
+
+    #personal-bank .p-sm-4 {
+        padding: 1.5rem !important
+    }
+
+    #personal-bank .pt-sm-4,
+    #personal-bank .py-sm-4 {
+        padding-top: 1.5rem !important
+    }
+
+    #personal-bank .pr-sm-4,
+    #personal-bank .px-sm-4 {
+        padding-right: 1.5rem !important
+    }
+
+    #personal-bank .pb-sm-4,
+    #personal-bank .py-sm-4 {
+        padding-bottom: 1.5rem !important
+    }
+
+    #personal-bank .pl-sm-4,
+    #personal-bank .px-sm-4 {
+        padding-left: 1.5rem !important
+    }
+
+    #personal-bank .p-sm-5 {
+        padding: 3rem !important
+    }
+
+    #personal-bank .pt-sm-5,
+    #personal-bank .py-sm-5 {
+        padding-top: 3rem !important
+    }
+
+    #personal-bank .pr-sm-5,
+    #personal-bank .px-sm-5 {
+        padding-right: 3rem !important
+    }
+
+    #personal-bank .pb-sm-5,
+    #personal-bank .py-sm-5 {
+        padding-bottom: 3rem !important
+    }
+
+    #personal-bank .pl-sm-5,
+    #personal-bank .px-sm-5 {
+        padding-left: 3rem !important
+    }
+
+    #personal-bank .m-sm-n1 {
+        margin: -.25rem !important
+    }
+
+    #personal-bank .mt-sm-n1,
+    #personal-bank .my-sm-n1 {
+        margin-top: -.25rem !important
+    }
+
+    #personal-bank .mr-sm-n1,
+    #personal-bank .mx-sm-n1 {
+        margin-right: -.25rem !important
+    }
+
+    #personal-bank .mb-sm-n1,
+    #personal-bank .my-sm-n1 {
+        margin-bottom: -.25rem !important
+    }
+
+    #personal-bank .ml-sm-n1,
+    #personal-bank .mx-sm-n1 {
+        margin-left: -.25rem !important
+    }
+
+    #personal-bank .m-sm-n2 {
+        margin: -.5rem !important
+    }
+
+    #personal-bank .mt-sm-n2,
+    #personal-bank .my-sm-n2 {
+        margin-top: -.5rem !important
+    }
+
+    #personal-bank .mr-sm-n2,
+    #personal-bank .mx-sm-n2 {
+        margin-right: -.5rem !important
+    }
+
+    #personal-bank .mb-sm-n2,
+    #personal-bank .my-sm-n2 {
+        margin-bottom: -.5rem !important
+    }
+
+    #personal-bank .ml-sm-n2,
+    #personal-bank .mx-sm-n2 {
+        margin-left: -.5rem !important
+    }
+
+    #personal-bank .m-sm-n3 {
+        margin: -1rem !important
+    }
+
+    #personal-bank .mt-sm-n3,
+    #personal-bank .my-sm-n3 {
+        margin-top: -1rem !important
+    }
+
+    #personal-bank .mr-sm-n3,
+    #personal-bank .mx-sm-n3 {
+        margin-right: -1rem !important
+    }
+
+    #personal-bank .mb-sm-n3,
+    #personal-bank .my-sm-n3 {
+        margin-bottom: -1rem !important
+    }
+
+    #personal-bank .ml-sm-n3,
+    #personal-bank .mx-sm-n3 {
+        margin-left: -1rem !important
+    }
+
+    #personal-bank .m-sm-n4 {
+        margin: -1.5rem !important
+    }
+
+    #personal-bank .mt-sm-n4,
+    #personal-bank .my-sm-n4 {
+        margin-top: -1.5rem !important
+    }
+
+    #personal-bank .mr-sm-n4,
+    #personal-bank .mx-sm-n4 {
+        margin-right: -1.5rem !important
+    }
+
+    #personal-bank .mb-sm-n4,
+    #personal-bank .my-sm-n4 {
+        margin-bottom: -1.5rem !important
+    }
+
+    #personal-bank .ml-sm-n4,
+    #personal-bank .mx-sm-n4 {
+        margin-left: -1.5rem !important
+    }
+
+    #personal-bank .m-sm-n5 {
+        margin: -3rem !important
+    }
+
+    #personal-bank .mt-sm-n5,
+    #personal-bank .my-sm-n5 {
+        margin-top: -3rem !important
+    }
+
+    #personal-bank .mr-sm-n5,
+    #personal-bank .mx-sm-n5 {
+        margin-right: -3rem !important
+    }
+
+    #personal-bank .mb-sm-n5,
+    #personal-bank .my-sm-n5 {
+        margin-bottom: -3rem !important
+    }
+
+    #personal-bank .ml-sm-n5,
+    #personal-bank .mx-sm-n5 {
+        margin-left: -3rem !important
+    }
+
+    #personal-bank .m-sm-auto {
+        margin: auto !important
+    }
+
+    #personal-bank .mt-sm-auto,
+    #personal-bank .my-sm-auto {
+        margin-top: auto !important
+    }
+
+    #personal-bank .mr-sm-auto,
+    #personal-bank .mx-sm-auto {
+        margin-right: auto !important
+    }
+
+    #personal-bank .mb-sm-auto,
+    #personal-bank .my-sm-auto {
+        margin-bottom: auto !important
+    }
+
+    #personal-bank .ml-sm-auto,
+    #personal-bank .mx-sm-auto {
+        margin-left: auto !important
+    }
+}
+
+@media (min-width:768px) {
+    #personal-bank .m-md-0 {
+        margin: 0 !important
+    }
+
+    #personal-bank .mt-md-0,
+    #personal-bank .my-md-0 {
+        margin-top: 0 !important
+    }
+
+    #personal-bank .mr-md-0,
+    #personal-bank .mx-md-0 {
+        margin-right: 0 !important
+    }
+
+    #personal-bank .mb-md-0,
+    #personal-bank .my-md-0 {
+        margin-bottom: 0 !important
+    }
+
+    #personal-bank .ml-md-0,
+    #personal-bank .mx-md-0 {
+        margin-left: 0 !important
+    }
+
+    #personal-bank .m-md-1 {
+        margin: .25rem !important
+    }
+
+    #personal-bank .mt-md-1,
+    #personal-bank .my-md-1 {
+        margin-top: .25rem !important
+    }
+
+    #personal-bank .mr-md-1,
+    #personal-bank .mx-md-1 {
+        margin-right: .25rem !important
+    }
+
+    #personal-bank .mb-md-1,
+    #personal-bank .my-md-1 {
+        margin-bottom: .25rem !important
+    }
+
+    #personal-bank .ml-md-1,
+    #personal-bank .mx-md-1 {
+        margin-left: .25rem !important
+    }
+
+    #personal-bank .m-md-2 {
+        margin: .5rem !important
+    }
+
+    #personal-bank .mt-md-2,
+    #personal-bank .my-md-2 {
+        margin-top: .5rem !important
+    }
+
+    #personal-bank .mr-md-2,
+    #personal-bank .mx-md-2 {
+        margin-right: .5rem !important
+    }
+
+    #personal-bank .mb-md-2,
+    #personal-bank .my-md-2 {
+        margin-bottom: .5rem !important
+    }
+
+    #personal-bank .ml-md-2,
+    #personal-bank .mx-md-2 {
+        margin-left: .5rem !important
+    }
+
+    #personal-bank .m-md-3 {
+        margin: 1rem !important
+    }
+
+    #personal-bank .mt-md-3,
+    #personal-bank .my-md-3 {
+        margin-top: 1rem !important
+    }
+
+    #personal-bank .mr-md-3,
+    #personal-bank .mx-md-3 {
+        margin-right: 1rem !important
+    }
+
+    #personal-bank .mb-md-3,
+    #personal-bank .my-md-3 {
+        margin-bottom: 1rem !important
+    }
+
+    #personal-bank .ml-md-3,
+    #personal-bank .mx-md-3 {
+        margin-left: 1rem !important
+    }
+
+    #personal-bank .m-md-4 {
+        margin: 1.5rem !important
+    }
+
+    #personal-bank .mt-md-4,
+    #personal-bank .my-md-4 {
+        margin-top: 1.5rem !important
+    }
+
+    #personal-bank .mr-md-4,
+    #personal-bank .mx-md-4 {
+        margin-right: 1.5rem !important
+    }
+
+    #personal-bank .mb-md-4,
+    #personal-bank .my-md-4 {
+        margin-bottom: 1.5rem !important
+    }
+
+    #personal-bank .ml-md-4,
+    #personal-bank .mx-md-4 {
+        margin-left: 1.5rem !important
+    }
+
+    #personal-bank .m-md-5 {
+        margin: 3rem !important
+    }
+
+    #personal-bank .mt-md-5,
+    #personal-bank .my-md-5 {
+        margin-top: 3rem !important
+    }
+
+    #personal-bank .mr-md-5,
+    #personal-bank .mx-md-5 {
+        margin-right: 3rem !important
+    }
+
+    #personal-bank .mb-md-5,
+    #personal-bank .my-md-5 {
+        margin-bottom: 3rem !important
+    }
+
+    #personal-bank .ml-md-5,
+    #personal-bank .mx-md-5 {
+        margin-left: 3rem !important
+    }
+
+    #personal-bank .p-md-0 {
+        padding: 0 !important
+    }
+
+    #personal-bank .pt-md-0,
+    #personal-bank .py-md-0 {
+        padding-top: 0 !important
+    }
+
+    #personal-bank .pr-md-0,
+    #personal-bank .px-md-0 {
+        padding-right: 0 !important
+    }
+
+    #personal-bank .pb-md-0,
+    #personal-bank .py-md-0 {
+        padding-bottom: 0 !important
+    }
+
+    #personal-bank .pl-md-0,
+    #personal-bank .px-md-0 {
+        padding-left: 0 !important
+    }
+
+    #personal-bank .p-md-1 {
+        padding: .25rem !important
+    }
+
+    #personal-bank .pt-md-1,
+    #personal-bank .py-md-1 {
+        padding-top: .25rem !important
+    }
+
+    #personal-bank .pr-md-1,
+    #personal-bank .px-md-1 {
+        padding-right: .25rem !important
+    }
+
+    #personal-bank .pb-md-1,
+    #personal-bank .py-md-1 {
+        padding-bottom: .25rem !important
+    }
+
+    #personal-bank .pl-md-1,
+    #personal-bank .px-md-1 {
+        padding-left: .25rem !important
+    }
+
+    #personal-bank .p-md-2 {
+        padding: .5rem !important
+    }
+
+    #personal-bank .pt-md-2,
+    #personal-bank .py-md-2 {
+        padding-top: .5rem !important
+    }
+
+    #personal-bank .pr-md-2,
+    #personal-bank .px-md-2 {
+        padding-right: .5rem !important
+    }
+
+    #personal-bank .pb-md-2,
+    #personal-bank .py-md-2 {
+        padding-bottom: .5rem !important
+    }
+
+    #personal-bank .pl-md-2,
+    #personal-bank .px-md-2 {
+        padding-left: .5rem !important
+    }
+
+    #personal-bank .p-md-3 {
+        padding: 1rem !important
+    }
+
+    #personal-bank .pt-md-3,
+    #personal-bank .py-md-3 {
+        padding-top: 1rem !important
+    }
+
+    #personal-bank .pr-md-3,
+    #personal-bank .px-md-3 {
+        padding-right: 1rem !important
+    }
+
+    #personal-bank .pb-md-3,
+    #personal-bank .py-md-3 {
+        padding-bottom: 1rem !important
+    }
+
+    #personal-bank .pl-md-3,
+    #personal-bank .px-md-3 {
+        padding-left: 1rem !important
+    }
+
+    #personal-bank .p-md-4 {
+        padding: 1.5rem !important
+    }
+
+    #personal-bank .pt-md-4,
+    #personal-bank .py-md-4 {
+        padding-top: 1.5rem !important
+    }
+
+    #personal-bank .pr-md-4,
+    #personal-bank .px-md-4 {
+        padding-right: 1.5rem !important
+    }
+
+    #personal-bank .pb-md-4,
+    #personal-bank .py-md-4 {
+        padding-bottom: 1.5rem !important
+    }
+
+    #personal-bank .pl-md-4,
+    #personal-bank .px-md-4 {
+        padding-left: 1.5rem !important
+    }
+
+    #personal-bank .p-md-5 {
+        padding: 3rem !important
+    }
+
+    #personal-bank .pt-md-5,
+    #personal-bank .py-md-5 {
+        padding-top: 3rem !important
+    }
+
+    #personal-bank .pr-md-5,
+    #personal-bank .px-md-5 {
+        padding-right: 3rem !important
+    }
+
+    #personal-bank .pb-md-5,
+    #personal-bank .py-md-5 {
+        padding-bottom: 3rem !important
+    }
+
+    #personal-bank .pl-md-5,
+    #personal-bank .px-md-5 {
+        padding-left: 3rem !important
+    }
+
+    #personal-bank .m-md-n1 {
+        margin: -.25rem !important
+    }
+
+    #personal-bank .mt-md-n1,
+    #personal-bank .my-md-n1 {
+        margin-top: -.25rem !important
+    }
+
+    #personal-bank .mr-md-n1,
+    #personal-bank .mx-md-n1 {
+        margin-right: -.25rem !important
+    }
+
+    #personal-bank .mb-md-n1,
+    #personal-bank .my-md-n1 {
+        margin-bottom: -.25rem !important
+    }
+
+    #personal-bank .ml-md-n1,
+    #personal-bank .mx-md-n1 {
+        margin-left: -.25rem !important
+    }
+
+    #personal-bank .m-md-n2 {
+        margin: -.5rem !important
+    }
+
+    #personal-bank .mt-md-n2,
+    #personal-bank .my-md-n2 {
+        margin-top: -.5rem !important
+    }
+
+    #personal-bank .mr-md-n2,
+    #personal-bank .mx-md-n2 {
+        margin-right: -.5rem !important
+    }
+
+    #personal-bank .mb-md-n2,
+    #personal-bank .my-md-n2 {
+        margin-bottom: -.5rem !important
+    }
+
+    #personal-bank .ml-md-n2,
+    #personal-bank .mx-md-n2 {
+        margin-left: -.5rem !important
+    }
+
+    #personal-bank .m-md-n3 {
+        margin: -1rem !important
+    }
+
+    #personal-bank .mt-md-n3,
+    #personal-bank .my-md-n3 {
+        margin-top: -1rem !important
+    }
+
+    #personal-bank .mr-md-n3,
+    #personal-bank .mx-md-n3 {
+        margin-right: -1rem !important
+    }
+
+    #personal-bank .mb-md-n3,
+    #personal-bank .my-md-n3 {
+        margin-bottom: -1rem !important
+    }
+
+    #personal-bank .ml-md-n3,
+    #personal-bank .mx-md-n3 {
+        margin-left: -1rem !important
+    }
+
+    #personal-bank .m-md-n4 {
+        margin: -1.5rem !important
+    }
+
+    #personal-bank .mt-md-n4,
+    #personal-bank .my-md-n4 {
+        margin-top: -1.5rem !important
+    }
+
+    #personal-bank .mr-md-n4,
+    #personal-bank .mx-md-n4 {
+        margin-right: -1.5rem !important
+    }
+
+    #personal-bank .mb-md-n4,
+    #personal-bank .my-md-n4 {
+        margin-bottom: -1.5rem !important
+    }
+
+    #personal-bank .ml-md-n4,
+    #personal-bank .mx-md-n4 {
+        margin-left: -1.5rem !important
+    }
+
+    #personal-bank .m-md-n5 {
+        margin: -3rem !important
+    }
+
+    #personal-bank .mt-md-n5,
+    #personal-bank .my-md-n5 {
+        margin-top: -3rem !important
+    }
+
+    #personal-bank .mr-md-n5,
+    #personal-bank .mx-md-n5 {
+        margin-right: -3rem !important
+    }
+
+    #personal-bank .mb-md-n5,
+    #personal-bank .my-md-n5 {
+        margin-bottom: -3rem !important
+    }
+
+    #personal-bank .ml-md-n5,
+    #personal-bank .mx-md-n5 {
+        margin-left: -3rem !important
+    }
+
+    #personal-bank .m-md-auto {
+        margin: auto !important
+    }
+
+    #personal-bank .mt-md-auto,
+    #personal-bank .my-md-auto {
+        margin-top: auto !important
+    }
+
+    #personal-bank .mr-md-auto,
+    #personal-bank .mx-md-auto {
+        margin-right: auto !important
+    }
+
+    #personal-bank .mb-md-auto,
+    #personal-bank .my-md-auto {
+        margin-bottom: auto !important
+    }
+
+    #personal-bank .ml-md-auto,
+    #personal-bank .mx-md-auto {
+        margin-left: auto !important
+    }
+}
+
+@media (min-width:992px) {
+    #personal-bank .m-lg-0 {
+        margin: 0 !important
+    }
+
+    #personal-bank .mt-lg-0,
+    #personal-bank .my-lg-0 {
+        margin-top: 0 !important
+    }
+
+    #personal-bank .mr-lg-0,
+    #personal-bank .mx-lg-0 {
+        margin-right: 0 !important
+    }
+
+    #personal-bank .mb-lg-0,
+    #personal-bank .my-lg-0 {
+        margin-bottom: 0 !important
+    }
+
+    #personal-bank .ml-lg-0,
+    #personal-bank .mx-lg-0 {
+        margin-left: 0 !important
+    }
+
+    #personal-bank .m-lg-1 {
+        margin: .25rem !important
+    }
+
+    #personal-bank .mt-lg-1,
+    #personal-bank .my-lg-1 {
+        margin-top: .25rem !important
+    }
+
+    #personal-bank .mr-lg-1,
+    #personal-bank .mx-lg-1 {
+        margin-right: .25rem !important
+    }
+
+    #personal-bank .mb-lg-1,
+    #personal-bank .my-lg-1 {
+        margin-bottom: .25rem !important
+    }
+
+    #personal-bank .ml-lg-1,
+    #personal-bank .mx-lg-1 {
+        margin-left: .25rem !important
+    }
+
+    #personal-bank .m-lg-2 {
+        margin: .5rem !important
+    }
+
+    #personal-bank .mt-lg-2,
+    #personal-bank .my-lg-2 {
+        margin-top: .5rem !important
+    }
+
+    #personal-bank .mr-lg-2,
+    #personal-bank .mx-lg-2 {
+        margin-right: .5rem !important
+    }
+
+    #personal-bank .mb-lg-2,
+    #personal-bank .my-lg-2 {
+        margin-bottom: .5rem !important
+    }
+
+    #personal-bank .ml-lg-2,
+    #personal-bank .mx-lg-2 {
+        margin-left: .5rem !important
+    }
+
+    #personal-bank .m-lg-3 {
+        margin: 1rem !important
+    }
+
+    #personal-bank .mt-lg-3,
+    #personal-bank .my-lg-3 {
+        margin-top: 1rem !important
+    }
+
+    #personal-bank .mr-lg-3,
+    #personal-bank .mx-lg-3 {
+        margin-right: 1rem !important
+    }
+
+    #personal-bank .mb-lg-3,
+    #personal-bank .my-lg-3 {
+        margin-bottom: 1rem !important
+    }
+
+    #personal-bank .ml-lg-3,
+    #personal-bank .mx-lg-3 {
+        margin-left: 1rem !important
+    }
+
+    #personal-bank .m-lg-4 {
+        margin: 1.5rem !important
+    }
+
+    #personal-bank .mt-lg-4,
+    #personal-bank .my-lg-4 {
+        margin-top: 1.5rem !important
+    }
+
+    #personal-bank .mr-lg-4,
+    #personal-bank .mx-lg-4 {
+        margin-right: 1.5rem !important
+    }
+
+    #personal-bank .mb-lg-4,
+    #personal-bank .my-lg-4 {
+        margin-bottom: 1.5rem !important
+    }
+
+    #personal-bank .ml-lg-4,
+    #personal-bank .mx-lg-4 {
+        margin-left: 1.5rem !important
+    }
+
+    #personal-bank .m-lg-5 {
+        margin: 3rem !important
+    }
+
+    #personal-bank .mt-lg-5,
+    #personal-bank .my-lg-5 {
+        margin-top: 3rem !important
+    }
+
+    #personal-bank .mr-lg-5,
+    #personal-bank .mx-lg-5 {
+        margin-right: 3rem !important
+    }
+
+    #personal-bank .mb-lg-5,
+    #personal-bank .my-lg-5 {
+        margin-bottom: 3rem !important
+    }
+
+    #personal-bank .ml-lg-5,
+    #personal-bank .mx-lg-5 {
+        margin-left: 3rem !important
+    }
+
+    #personal-bank .p-lg-0 {
+        padding: 0 !important
+    }
+
+    #personal-bank .pt-lg-0,
+    #personal-bank .py-lg-0 {
+        padding-top: 0 !important
+    }
+
+    #personal-bank .pr-lg-0,
+    #personal-bank .px-lg-0 {
+        padding-right: 0 !important
+    }
+
+    #personal-bank .pb-lg-0,
+    #personal-bank .py-lg-0 {
+        padding-bottom: 0 !important
+    }
+
+    #personal-bank .pl-lg-0,
+    #personal-bank .px-lg-0 {
+        padding-left: 0 !important
+    }
+
+    #personal-bank .p-lg-1 {
+        padding: .25rem !important
+    }
+
+    #personal-bank .pt-lg-1,
+    #personal-bank .py-lg-1 {
+        padding-top: .25rem !important
+    }
+
+    #personal-bank .pr-lg-1,
+    #personal-bank .px-lg-1 {
+        padding-right: .25rem !important
+    }
+
+    #personal-bank .pb-lg-1,
+    #personal-bank .py-lg-1 {
+        padding-bottom: .25rem !important
+    }
+
+    #personal-bank .pl-lg-1,
+    #personal-bank .px-lg-1 {
+        padding-left: .25rem !important
+    }
+
+    #personal-bank .p-lg-2 {
+        padding: .5rem !important
+    }
+
+    #personal-bank .pt-lg-2,
+    #personal-bank .py-lg-2 {
+        padding-top: .5rem !important
+    }
+
+    #personal-bank .pr-lg-2,
+    #personal-bank .px-lg-2 {
+        padding-right: .5rem !important
+    }
+
+    #personal-bank .pb-lg-2,
+    #personal-bank .py-lg-2 {
+        padding-bottom: .5rem !important
+    }
+
+    #personal-bank .pl-lg-2,
+    #personal-bank .px-lg-2 {
+        padding-left: .5rem !important
+    }
+
+    #personal-bank .p-lg-3 {
+        padding: 1rem !important
+    }
+
+    #personal-bank .pt-lg-3,
+    #personal-bank .py-lg-3 {
+        padding-top: 1rem !important
+    }
+
+    #personal-bank .pr-lg-3,
+    #personal-bank .px-lg-3 {
+        padding-right: 1rem !important
+    }
+
+    #personal-bank .pb-lg-3,
+    #personal-bank .py-lg-3 {
+        padding-bottom: 1rem !important
+    }
+
+    #personal-bank .pl-lg-3,
+    #personal-bank .px-lg-3 {
+        padding-left: 1rem !important
+    }
+
+    #personal-bank .p-lg-4 {
+        padding: 1.5rem !important
+    }
+
+    #personal-bank .pt-lg-4,
+    #personal-bank .py-lg-4 {
+        padding-top: 1.5rem !important
+    }
+
+    #personal-bank .pr-lg-4,
+    #personal-bank .px-lg-4 {
+        padding-right: 1.5rem !important
+    }
+
+    #personal-bank .pb-lg-4,
+    #personal-bank .py-lg-4 {
+        padding-bottom: 1.5rem !important
+    }
+
+    #personal-bank .pl-lg-4,
+    #personal-bank .px-lg-4 {
+        padding-left: 1.5rem !important
+    }
+
+    #personal-bank .p-lg-5 {
+        padding: 3rem !important
+    }
+
+    #personal-bank .pt-lg-5,
+    #personal-bank .py-lg-5 {
+        padding-top: 3rem !important
+    }
+
+    #personal-bank .pr-lg-5,
+    #personal-bank .px-lg-5 {
+        padding-right: 3rem !important
+    }
+
+    #personal-bank .pb-lg-5,
+    #personal-bank .py-lg-5 {
+        padding-bottom: 3rem !important
+    }
+
+    #personal-bank .pl-lg-5,
+    #personal-bank .px-lg-5 {
+        padding-left: 3rem !important
+    }
+
+    #personal-bank .m-lg-n1 {
+        margin: -.25rem !important
+    }
+
+    #personal-bank .mt-lg-n1,
+    #personal-bank .my-lg-n1 {
+        margin-top: -.25rem !important
+    }
+
+    #personal-bank .mr-lg-n1,
+    #personal-bank .mx-lg-n1 {
+        margin-right: -.25rem !important
+    }
+
+    #personal-bank .mb-lg-n1,
+    #personal-bank .my-lg-n1 {
+        margin-bottom: -.25rem !important
+    }
+
+    #personal-bank .ml-lg-n1,
+    #personal-bank .mx-lg-n1 {
+        margin-left: -.25rem !important
+    }
+
+    #personal-bank .m-lg-n2 {
+        margin: -.5rem !important
+    }
+
+    #personal-bank .mt-lg-n2,
+    #personal-bank .my-lg-n2 {
+        margin-top: -.5rem !important
+    }
+
+    #personal-bank .mr-lg-n2,
+    #personal-bank .mx-lg-n2 {
+        margin-right: -.5rem !important
+    }
+
+    #personal-bank .mb-lg-n2,
+    #personal-bank .my-lg-n2 {
+        margin-bottom: -.5rem !important
+    }
+
+    #personal-bank .ml-lg-n2,
+    #personal-bank .mx-lg-n2 {
+        margin-left: -.5rem !important
+    }
+
+    #personal-bank .m-lg-n3 {
+        margin: -1rem !important
+    }
+
+    #personal-bank .mt-lg-n3,
+    #personal-bank .my-lg-n3 {
+        margin-top: -1rem !important
+    }
+
+    #personal-bank .mr-lg-n3,
+    #personal-bank .mx-lg-n3 {
+        margin-right: -1rem !important
+    }
+
+    #personal-bank .mb-lg-n3,
+    #personal-bank .my-lg-n3 {
+        margin-bottom: -1rem !important
+    }
+
+    #personal-bank .ml-lg-n3,
+    #personal-bank .mx-lg-n3 {
+        margin-left: -1rem !important
+    }
+
+    #personal-bank .m-lg-n4 {
+        margin: -1.5rem !important
+    }
+
+    #personal-bank .mt-lg-n4,
+    #personal-bank .my-lg-n4 {
+        margin-top: -1.5rem !important
+    }
+
+    #personal-bank .mr-lg-n4,
+    #personal-bank .mx-lg-n4 {
+        margin-right: -1.5rem !important
+    }
+
+    #personal-bank .mb-lg-n4,
+    #personal-bank .my-lg-n4 {
+        margin-bottom: -1.5rem !important
+    }
+
+    #personal-bank .ml-lg-n4,
+    #personal-bank .mx-lg-n4 {
+        margin-left: -1.5rem !important
+    }
+
+    #personal-bank .m-lg-n5 {
+        margin: -3rem !important
+    }
+
+    #personal-bank .mt-lg-n5,
+    #personal-bank .my-lg-n5 {
+        margin-top: -3rem !important
+    }
+
+    #personal-bank .mr-lg-n5,
+    #personal-bank .mx-lg-n5 {
+        margin-right: -3rem !important
+    }
+
+    #personal-bank .mb-lg-n5,
+    #personal-bank .my-lg-n5 {
+        margin-bottom: -3rem !important
+    }
+
+    #personal-bank .ml-lg-n5,
+    #personal-bank .mx-lg-n5 {
+        margin-left: -3rem !important
+    }
+
+    #personal-bank .m-lg-auto {
+        margin: auto !important
+    }
+
+    #personal-bank .mt-lg-auto,
+    #personal-bank .my-lg-auto {
+        margin-top: auto !important
+    }
+
+    #personal-bank .mr-lg-auto,
+    #personal-bank .mx-lg-auto {
+        margin-right: auto !important
+    }
+
+    #personal-bank .mb-lg-auto,
+    #personal-bank .my-lg-auto {
+        margin-bottom: auto !important
+    }
+
+    #personal-bank .ml-lg-auto,
+    #personal-bank .mx-lg-auto {
+        margin-left: auto !important
+    }
+}
+
+@media (min-width:1200px) {
+    #personal-bank .m-xl-0 {
+        margin: 0 !important
+    }
+
+    #personal-bank .mt-xl-0,
+    #personal-bank .my-xl-0 {
+        margin-top: 0 !important
+    }
+
+    #personal-bank .mr-xl-0,
+    #personal-bank .mx-xl-0 {
+        margin-right: 0 !important
+    }
+
+    #personal-bank .mb-xl-0,
+    #personal-bank .my-xl-0 {
+        margin-bottom: 0 !important
+    }
+
+    #personal-bank .ml-xl-0,
+    #personal-bank .mx-xl-0 {
+        margin-left: 0 !important
+    }
+
+    #personal-bank .m-xl-1 {
+        margin: .25rem !important
+    }
+
+    #personal-bank .mt-xl-1,
+    #personal-bank .my-xl-1 {
+        margin-top: .25rem !important
+    }
+
+    #personal-bank .mr-xl-1,
+    #personal-bank .mx-xl-1 {
+        margin-right: .25rem !important
+    }
+
+    #personal-bank .mb-xl-1,
+    #personal-bank .my-xl-1 {
+        margin-bottom: .25rem !important
+    }
+
+    #personal-bank .ml-xl-1,
+    #personal-bank .mx-xl-1 {
+        margin-left: .25rem !important
+    }
+
+    #personal-bank .m-xl-2 {
+        margin: .5rem !important
+    }
+
+    #personal-bank .mt-xl-2,
+    #personal-bank .my-xl-2 {
+        margin-top: .5rem !important
+    }
+
+    #personal-bank .mr-xl-2,
+    #personal-bank .mx-xl-2 {
+        margin-right: .5rem !important
+    }
+
+    #personal-bank .mb-xl-2,
+    #personal-bank .my-xl-2 {
+        margin-bottom: .5rem !important
+    }
+
+    #personal-bank .ml-xl-2,
+    #personal-bank .mx-xl-2 {
+        margin-left: .5rem !important
+    }
+
+    #personal-bank .m-xl-3 {
+        margin: 1rem !important
+    }
+
+    #personal-bank .mt-xl-3,
+    #personal-bank .my-xl-3 {
+        margin-top: 1rem !important
+    }
+
+    #personal-bank .mr-xl-3,
+    #personal-bank .mx-xl-3 {
+        margin-right: 1rem !important
+    }
+
+    #personal-bank .mb-xl-3,
+    #personal-bank .my-xl-3 {
+        margin-bottom: 1rem !important
+    }
+
+    #personal-bank .ml-xl-3,
+    #personal-bank .mx-xl-3 {
+        margin-left: 1rem !important
+    }
+
+    #personal-bank .m-xl-4 {
+        margin: 1.5rem !important
+    }
+
+    #personal-bank .mt-xl-4,
+    #personal-bank .my-xl-4 {
+        margin-top: 1.5rem !important
+    }
+
+    #personal-bank .mr-xl-4,
+    #personal-bank .mx-xl-4 {
+        margin-right: 1.5rem !important
+    }
+
+    #personal-bank .mb-xl-4,
+    #personal-bank .my-xl-4 {
+        margin-bottom: 1.5rem !important
+    }
+
+    #personal-bank .ml-xl-4,
+    #personal-bank .mx-xl-4 {
+        margin-left: 1.5rem !important
+    }
+
+    #personal-bank .m-xl-5 {
+        margin: 3rem !important
+    }
+
+    #personal-bank .mt-xl-5,
+    #personal-bank .my-xl-5 {
+        margin-top: 3rem !important
+    }
+
+    #personal-bank .mr-xl-5,
+    #personal-bank .mx-xl-5 {
+        margin-right: 3rem !important
+    }
+
+    #personal-bank .mb-xl-5,
+    #personal-bank .my-xl-5 {
+        margin-bottom: 3rem !important
+    }
+
+    #personal-bank .ml-xl-5,
+    #personal-bank .mx-xl-5 {
+        margin-left: 3rem !important
+    }
+
+    #personal-bank .p-xl-0 {
+        padding: 0 !important
+    }
+
+    #personal-bank .pt-xl-0,
+    #personal-bank .py-xl-0 {
+        padding-top: 0 !important
+    }
+
+    #personal-bank .pr-xl-0,
+    #personal-bank .px-xl-0 {
+        padding-right: 0 !important
+    }
+
+    #personal-bank .pb-xl-0,
+    #personal-bank .py-xl-0 {
+        padding-bottom: 0 !important
+    }
+
+    #personal-bank .pl-xl-0,
+    #personal-bank .px-xl-0 {
+        padding-left: 0 !important
+    }
+
+    #personal-bank .p-xl-1 {
+        padding: .25rem !important
+    }
+
+    #personal-bank .pt-xl-1,
+    #personal-bank .py-xl-1 {
+        padding-top: .25rem !important
+    }
+
+    #personal-bank .pr-xl-1,
+    #personal-bank .px-xl-1 {
+        padding-right: .25rem !important
+    }
+
+    #personal-bank .pb-xl-1,
+    #personal-bank .py-xl-1 {
+        padding-bottom: .25rem !important
+    }
+
+    #personal-bank .pl-xl-1,
+    #personal-bank .px-xl-1 {
+        padding-left: .25rem !important
+    }
+
+    #personal-bank .p-xl-2 {
+        padding: .5rem !important
+    }
+
+    #personal-bank .pt-xl-2,
+    #personal-bank .py-xl-2 {
+        padding-top: .5rem !important
+    }
+
+    #personal-bank .pr-xl-2,
+    #personal-bank .px-xl-2 {
+        padding-right: .5rem !important
+    }
+
+    #personal-bank .pb-xl-2,
+    #personal-bank .py-xl-2 {
+        padding-bottom: .5rem !important
+    }
+
+    #personal-bank .pl-xl-2,
+    #personal-bank .px-xl-2 {
+        padding-left: .5rem !important
+    }
+
+    #personal-bank .p-xl-3 {
+        padding: 1rem !important
+    }
+
+    #personal-bank .pt-xl-3,
+    #personal-bank .py-xl-3 {
+        padding-top: 1rem !important
+    }
+
+    #personal-bank .pr-xl-3,
+    #personal-bank .px-xl-3 {
+        padding-right: 1rem !important
+    }
+
+    #personal-bank .pb-xl-3,
+    #personal-bank .py-xl-3 {
+        padding-bottom: 1rem !important
+    }
+
+    #personal-bank .pl-xl-3,
+    #personal-bank .px-xl-3 {
+        padding-left: 1rem !important
+    }
+
+    #personal-bank .p-xl-4 {
+        padding: 1.5rem !important
+    }
+
+    #personal-bank .pt-xl-4,
+    #personal-bank .py-xl-4 {
+        padding-top: 1.5rem !important
+    }
+
+    #personal-bank .pr-xl-4,
+    #personal-bank .px-xl-4 {
+        padding-right: 1.5rem !important
+    }
+
+    #personal-bank .pb-xl-4,
+    #personal-bank .py-xl-4 {
+        padding-bottom: 1.5rem !important
+    }
+
+    #personal-bank .pl-xl-4,
+    #personal-bank .px-xl-4 {
+        padding-left: 1.5rem !important
+    }
+
+    #personal-bank .p-xl-5 {
+        padding: 3rem !important
+    }
+
+    #personal-bank .pt-xl-5,
+    #personal-bank .py-xl-5 {
+        padding-top: 3rem !important
+    }
+
+    #personal-bank .pr-xl-5,
+    #personal-bank .px-xl-5 {
+        padding-right: 3rem !important
+    }
+
+    #personal-bank .pb-xl-5,
+    #personal-bank .py-xl-5 {
+        padding-bottom: 3rem !important
+    }
+
+    #personal-bank .pl-xl-5,
+    #personal-bank .px-xl-5 {
+        padding-left: 3rem !important
+    }
+
+    #personal-bank .m-xl-n1 {
+        margin: -.25rem !important
+    }
+
+    #personal-bank .mt-xl-n1,
+    #personal-bank .my-xl-n1 {
+        margin-top: -.25rem !important
+    }
+
+    #personal-bank .mr-xl-n1,
+    #personal-bank .mx-xl-n1 {
+        margin-right: -.25rem !important
+    }
+
+    #personal-bank .mb-xl-n1,
+    #personal-bank .my-xl-n1 {
+        margin-bottom: -.25rem !important
+    }
+
+    #personal-bank .ml-xl-n1,
+    #personal-bank .mx-xl-n1 {
+        margin-left: -.25rem !important
+    }
+
+    #personal-bank .m-xl-n2 {
+        margin: -.5rem !important
+    }
+
+    #personal-bank .mt-xl-n2,
+    #personal-bank .my-xl-n2 {
+        margin-top: -.5rem !important
+    }
+
+    #personal-bank .mr-xl-n2,
+    #personal-bank .mx-xl-n2 {
+        margin-right: -.5rem !important
+    }
+
+    #personal-bank .mb-xl-n2,
+    #personal-bank .my-xl-n2 {
+        margin-bottom: -.5rem !important
+    }
+
+    #personal-bank .ml-xl-n2,
+    #personal-bank .mx-xl-n2 {
+        margin-left: -.5rem !important
+    }
+
+    #personal-bank .m-xl-n3 {
+        margin: -1rem !important
+    }
+
+    #personal-bank .mt-xl-n3,
+    #personal-bank .my-xl-n3 {
+        margin-top: -1rem !important
+    }
+
+    #personal-bank .mr-xl-n3,
+    #personal-bank .mx-xl-n3 {
+        margin-right: -1rem !important
+    }
+
+    #personal-bank .mb-xl-n3,
+    #personal-bank .my-xl-n3 {
+        margin-bottom: -1rem !important
+    }
+
+    #personal-bank .ml-xl-n3,
+    #personal-bank .mx-xl-n3 {
+        margin-left: -1rem !important
+    }
+
+    #personal-bank .m-xl-n4 {
+        margin: -1.5rem !important
+    }
+
+    #personal-bank .mt-xl-n4,
+    #personal-bank .my-xl-n4 {
+        margin-top: -1.5rem !important
+    }
+
+    #personal-bank .mr-xl-n4,
+    #personal-bank .mx-xl-n4 {
+        margin-right: -1.5rem !important
+    }
+
+    #personal-bank .mb-xl-n4,
+    #personal-bank .my-xl-n4 {
+        margin-bottom: -1.5rem !important
+    }
+
+    #personal-bank .ml-xl-n4,
+    #personal-bank .mx-xl-n4 {
+        margin-left: -1.5rem !important
+    }
+
+    #personal-bank .m-xl-n5 {
+        margin: -3rem !important
+    }
+
+    #personal-bank .mt-xl-n5,
+    #personal-bank .my-xl-n5 {
+        margin-top: -3rem !important
+    }
+
+    #personal-bank .mr-xl-n5,
+    #personal-bank .mx-xl-n5 {
+        margin-right: -3rem !important
+    }
+
+    #personal-bank .mb-xl-n5,
+    #personal-bank .my-xl-n5 {
+        margin-bottom: -3rem !important
+    }
+
+    #personal-bank .ml-xl-n5,
+    #personal-bank .mx-xl-n5 {
+        margin-left: -3rem !important
+    }
+
+    #personal-bank .m-xl-auto {
+        margin: auto !important
+    }
+
+    #personal-bank .mt-xl-auto,
+    #personal-bank .my-xl-auto {
+        margin-top: auto !important
+    }
+
+    #personal-bank .mr-xl-auto,
+    #personal-bank .mx-xl-auto {
+        margin-right: auto !important
+    }
+
+    #personal-bank .mb-xl-auto,
+    #personal-bank .my-xl-auto {
+        margin-bottom: auto !important
+    }
+
+    #personal-bank .ml-xl-auto,
+    #personal-bank .mx-xl-auto {
+        margin-left: auto !important
+    }
+}
+
+#personal-bank .modal-open {
+    overflow: hidden
+}
+
+#personal-bank .modal-open .modal {
+    overflow-x: hidden;
+    overflow-y: auto
+}
+
+#personal-bank .modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1050;
+    display: none;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    outline: 0
+}
+
+#personal-bank .modal-dialog {
+    position: relative;
+    width: auto;
+    margin: .5rem;
+    pointer-events: none
+}
+
+.modal.fade #personal-bank .modal-dialog {
+    transition: transform .3s ease-out;
+    transform: translateY(-50px)
+}
+
+@media (prefers-reduced-motion:reduce) {
+    .modal.fade #personal-bank .modal-dialog {
+        transition: none
+    }
+}
+
+.modal.show #personal-bank .modal-dialog {
+    transform: none
+}
+
+.modal.modal-static #personal-bank .modal-dialog {
+    transform: scale(1.02)
+}
+
+#personal-bank .modal-dialog-scrollable {
+    display: flex;
+    max-height: calc(100% - 1rem)
+}
+
+#personal-bank .modal-dialog-scrollable .modal-content {
+    max-height: calc(100vh - 1rem);
+    overflow: hidden
+}
+
+#personal-bank .modal-dialog-scrollable .modal-footer,
+#personal-bank .modal-dialog-scrollable .modal-header {
+    flex-shrink: 0
+}
+
+#personal-bank .modal-dialog-scrollable .modal-body {
+    overflow-y: auto
+}
+
+#personal-bank .modal-dialog-centered {
+    display: flex;
+    align-items: center;
+    min-height: calc(100% - 1rem)
+}
+
+#personal-bank .modal-dialog-centered:before {
+    display: block;
+    height: calc(100vh - 1rem);
+    height: min-content;
+    content: ""
+}
+
+#personal-bank .modal-dialog-centered.modal-dialog-scrollable {
+    flex-direction: column;
+    justify-content: center;
+    height: 100%
+}
+
+#personal-bank .modal-dialog-centered.modal-dialog-scrollable .modal-content {
+    max-height: none
+}
+
+#personal-bank .modal-dialog-centered.modal-dialog-scrollable:before {
+    content: none
+}
+
+#personal-bank .modal-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    pointer-events: auto;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid rgba(0, 0, 0, .2);
+    border-radius: .3rem;
+    outline: 0
+}
+
+#personal-bank .modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1040;
+    width: 100vw;
+    height: 100vh;
+    background-color: #000
+}
+
+#personal-bank .modal-backdrop.fade {
+    opacity: 0
+}
+
+#personal-bank .modal-backdrop.show {
+    opacity: .5
+}
+
+#personal-bank .modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 1rem;
+    border-bottom: 1px solid #dee2e6;
+    border-top-left-radius: calc(.3rem - 1px);
+    border-top-right-radius: calc(.3rem - 1px)
+}
+
+#personal-bank .modal-header .close {
+    padding: 1rem;
+    margin: -1rem -1rem -1rem auto
+}
+
+#personal-bank .modal-title {
+    margin-bottom: 0;
+    line-height: 1.5
+}
+
+#personal-bank .modal-body {
+    position: relative;
+    flex: 1 1 auto;
+    padding: 1rem
+}
+
+#personal-bank .modal-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    padding: .75rem;
+    border-top: 1px solid #dee2e6;
+    border-bottom-right-radius: calc(.3rem - 1px);
+    border-bottom-left-radius: calc(.3rem - 1px)
+}
+
+#personal-bank .modal-footer > * {
+    margin: .25rem
+}
+
+#personal-bank .modal-scrollbar-measure {
+    position: absolute;
+    top: -9999px;
+    width: 50px;
+    height: 50px;
+    overflow: scroll
+}
+
+@media (min-width:576px) {
+    #personal-bank .modal-dialog {
+        max-width: 500px;
+        margin: 1.75rem auto
+    }
+
+    #personal-bank .modal-dialog-scrollable {
+        max-height: calc(100% - 3.5rem)
+    }
+
+    #personal-bank .modal-dialog-scrollable .modal-content {
+        max-height: calc(100vh - 3.5rem)
+    }
+
+    #personal-bank .modal-dialog-centered {
+        min-height: calc(100% - 3.5rem)
+    }
+
+    #personal-bank .modal-dialog-centered:before {
+        height: calc(100vh - 3.5rem);
+        height: min-content
+    }
+
+    #personal-bank .modal-sm {
+        max-width: 300px
+    }
+}
+
+@media (min-width:992px) {
+
+    #personal-bank .modal-lg,
+    #personal-bank .modal-xl {
+        max-width: 800px
+    }
+}
+
+@media (min-width:1200px) {
+    #personal-bank .modal-xl {
+        max-width: 1140px
+    }
+}
+
+#personal-bank .modal-dialog {
+    max-width: 768px
+}
+
+#personal-bank .modal-dialog iframe {
+    width: 100%;
+    height: 436px
+}
+
+#personal-bank .modal-dialog .close {
+    position: absolute;
+    right: -20px;
+    top: -20px;
+    padding-top: 10px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 0;
+    box-shadow: none;
+    width: 35px;
+    height: 35px;
+    outline: 0;
+    cursor: pointer
+}
+
+#personal-bank .modal-dialog .close span {
+    font-size: 30px;
+    font-weight: 700
+}
+
+#personal-bank #banner-alerta {
+    background-color: #faf7f5
+}
+
+#personal-bank #banner-alerta .container {
+    max-width: 100%;
+    padding: 0 48px;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center
+}
+
+@media (max-width:767.98px) {
+    #personal-bank #banner-alerta .container {
+        padding: 0 15px;
+        align-items: flex-start
+    }
+}
+
+#personal-bank #banner-alerta .container .c-left {
+    display: inline-block
+}
+
+#personal-bank #banner-alerta .container br {
+    display: none
+}
+
+@media (max-width:767.98px) {
+    #personal-bank #banner-alerta .container br {
+        display: block
+    }
+}
+
+#personal-bank #banner-alerta .container p {
+    font-family: ItauText, sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #56504c;
+    vertical-align: middle;
+    display: inline-block;
+    margin: 28px 0;
+    padding-left: 48px;
+    position: relative
+}
+
+@media (max-width:767.98px) {
+    #personal-bank #banner-alerta .container p {
+        margin: 16px 0;
+        padding-left: 40px;
+        width: 89%
+    }
+}
+
+#personal-bank #banner-alerta .container p:before {
+    content: "";
+    width: 32px;
+    height: 32px;
+    display: inline-block;
+    vertical-align: middle;
+    background: url(icon-alerta.d287e72a.svg) no-repeat 50%;
+    position: absolute;
+    left: 0;
+    top: -3px
+}
+
+@media (max-width:767.98px) {
+    #personal-bank #banner-alerta .container p:before {
+        width: 28px;
+        height: 28px;
+        background-size: 28px auto;
+        top: 0
+    }
+}
+
+#personal-bank #banner-alerta .container .icon-close {
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+    vertical-align: middle;
+    background: url(close.24fb46be.svg) no-repeat 50%;
+    margin-left: 16px;
+    cursor: pointer;
+    flex-shrink: 0
+}
+
+@media (max-width:767.98px) {
+    #personal-bank #banner-alerta .container .icon-close {
+        margin-top: 16px;
+        margin-left: 13px
+    }
+}
+
+#personal-bank #banner-alerta .container .link-alert {
+    font-family: ItauText, sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    color: #007ab7;
+    text-decoration: none;
+    display: inline-block
+}
+
+#personal-bank #banner-alerta .container .link-alert:hover {
+    color: #004480
+}
+
+@media screen and (max-width:640px) {
+    #personal-bank #banner-alerta .container .br-desk {
+        display: none
+    }
+}
+
+#personal-bank h2 {
+    font-size: 3rem;
+    color: #e2b26a;
+    font-weight: 300;
+    font-family: ItauDisplay, sans-serif;
+    line-height: 3.5rem
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank h2 {
+        font-size: 32px;
+        line-height: 40px
+    }
+}
+
+#personal-bank h3 {
+    font-size: 2rem;
+    line-height: 40px;
+    font-weight: 300;
+    font-family: ItauDisplay, sans-serif;
+    color: #4e3c22
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank h3 {
+        font-size: 24px;
+        line-height: 32px
+    }
+}
+
+#personal-bank p {
+    font-family: ItauText, sans-serif
+}
+
+#personal-bank p.subtitle {
+    color: #89837f
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank p.subtitle {
+        width: 316px
+    }
+}
+
+#personal-bank .btn-gold {
+    font-weight: 700;
+    font-family: ItauDisplay, sans-serif;
+    text-transform: lowercase;
+    display: inline-block;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    background: #e2b26a;
+    border-radius: 4px;
+    text-decoration: none;
+    user-select: none;
+    color: #262220;
+    font-size: 18px;
+    padding: 13px 48px;
+    line-height: 27px;
+    outline: 0;
+    transition: all .35s ease;
+    min-width: 157px
+}
+
+#personal-bank .btn-gold:hover {
+    background-color: #fff;
+    text-decoration: none;
+    color: #4e3c22;
+    transition: all .35s ease
+}
+
+#personal-bank .btn-gold:focus {
+    outline: 0;
+    box-shadow: none
+}
+
+#personal-bank .btn-outline {
+    font-weight: 700;
+    font-family: ItauDisplay, sans-serif;
+    text-transform: lowercase;
+    display: inline-block;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    background: transparent;
+    border: 1px solid #4e3c22;
+    border-radius: 4px;
+    text-decoration: none;
+    user-select: none;
+    color: #4e3c22;
+    font-size: 18px;
+    padding: 13px 48px;
+    line-height: 27px;
+    outline: 0;
+    transition: all .35s ease;
+    min-width: 157px;
+    margin-top: 10px
+}
+
+#personal-bank .btn-outline:hover {
+    background-color: #e2b26a;
+    border-color: #e2b26a;
+    text-decoration: none;
+    color: #fff;
+    transition: all .35s ease
+}
+
+#personal-bank .btn-outline:focus {
+    outline: 0;
+    box-shadow: none
+}
+
+#personal-bank .beneficios,
+#personal-bank .contacto,
+#personal-bank .soluciones {
+    padding: 80px 0 10px
+}
+
+#personal-bank .beneficios {
+    padding-bottom: 80px
+}
+
+#personal-bank .hero {
+    height: 640px;
+    background: url(hero-bg.d79a387d.png) no-repeat 50%;
+    background-size: cover
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .hero {
+        margin-bottom: 30px;
+        height: 375px
+    }
+}
+
+#personal-bank .hero p {
+    color: #edede8;
+    margin-bottom: 30px;
+    max-width: 370px
+}
+
+#personal-bank .hero .container {
+    height: 100%
+}
+
+#personal-bank .hero .flex {
+    height: 100%;
+    align-items: center
+}
+
+@media screen and (max-width:992px) {
+    #personal-bank .hero .flex .col-12 {
+        flex: unset
+    }
+}
+
+@media screen and (max-width:992px) {
+    #personal-bank .hero .flex {
+        flex-direction: column-reverse;
+        margin: 0 auto;
+        max-width: 400px;
+        justify-content: center
+    }
+}
+
+#personal-bank .atributos {
+    padding: 100px 0 120px
+}
+
+@media screen and (max-width:992px) {
+    #personal-bank .atributos {
+        padding: 0 0 30px
+    }
+}
+
+#personal-bank .atributos .container {
+    max-width: none
+}
+
+#personal-bank .atributos .row {
+    display: flex;
+    justify-content: space-between
+}
+
+@media screen and (max-width:992px) {
+    #personal-bank .atributos .row {
+        flex-direction: column-reverse
+    }
+}
+
+#personal-bank .atributos .row > div {
+    padding: 0
+}
+
+@media screen and (max-width:992px) {
+    #personal-bank .atributos .row > div {
+        padding-top: 30px
+    }
+}
+
+#personal-bank .atributos .row.invert {
+    flex-direction: row-reverse
+}
+
+@media screen and (max-width:992px) {
+    #personal-bank .atributos .row.invert {
+        flex-direction: column-reverse
+    }
+}
+
+#personal-bank .atributos .row .icon {
+    display: block;
+    height: 64px;
+    width: 64px;
+    border-radius: 50%;
+    background: #e2b26a;
+    text-align: center;
+    padding: 18px 0;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 24px rgba(174, 136, 62, .2)
+}
+
+#personal-bank .atributos .row .txt {
+    display: flex;
+    align-items: center;
+    padding: 0 0 0 165px !important
+}
+
+@media screen and (max-width:992px) {
+    #personal-bank .atributos .row .txt {
+        align-items: center;
+        justify-content: center;
+        padding: 30px 15px !important
+    }
+}
+
+#personal-bank .atributos .row .txt > div {
+    max-width: 470px
+}
+
+#personal-bank .atributos .row .txt p {
+    color: #89837f;
+    width: 477px
+}
+
+@media screen and (max-width:992px) {
+    #personal-bank .atributos .row .txt p {
+        width: 328px
+    }
+}
+
+#personal-bank .atributos .row .img > img {
+    display: block
+}
+
+@media screen and (max-width:992px) {
+    #personal-bank .atributos .row .img {
+        display: flex;
+        justify-content: center
+    }
+}
+
+@media screen and (max-width:992px) {
+    #personal-bank .atributos .row .img img {
+        max-width: 470px
+    }
+}
+
+#personal-bank .box-info-solicitar {
+    box-shadow: 0 8.446px 16.892px 0 rgba(86, 80, 76, .04), 0 1.689px 16.892px 0 rgba(86, 80, 76, .04), 0 1px 4px 0 rgba(86, 80, 76, .04);
+    padding: 18px;
+    max-width: 864px;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+    margin: 0 auto 31px
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .box-info-solicitar {
+        align-items: start;
+        padding: 15px
+    }
+}
+
+#personal-bank .box-info-solicitar svg {
+    margin-right: 11px
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .box-info-solicitar svg {
+        margin-top: 3px
+    }
+}
+
+#personal-bank .box-info-solicitar .copy {
+    font-family: ItauText, sans-serif;
+    font-size: 14px;
+    line-height: 24px;
+    font-style: normal;
+    color: #89837f;
+    margin: 0
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .box-info-solicitar .copy {
+        max-width: 90%
+    }
+}
+
+#personal-bank .box-info-solicitar .copy .link {
+    color: #007ab7;
+    transition: all .3s
+}
+
+#personal-bank .box-info-solicitar .copy .link:hover {
+    color: #004480;
+    text-decoration: none
+}
+
+#personal-bank .banner-beneficios {
+    margin-top: 104px;
+    padding-top: 100px;
+    padding-bottom: 69px;
+    background: url(banner-beneficios-bg.5c94131f.png) no-repeat;
+    background-size: cover;
+    width: 100%
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios {
+        background: url(banner-beneficios-responsive.68d6afb7.png) no-repeat;
+        background-size: cover;
+        margin-top: 0;
+        padding-top: 48px;
+        padding-bottom: 48px
+    }
+}
+
+#personal-bank .banner-beneficios .title-banner-beneficios {
+    font-size: 32px;
+    line-height: 40px;
+    margin-top: 6rem;
+    font-weight: 100
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .title-banner-beneficios {
+        font-size: 22px;
+        line-height: 32px;
+        margin-top: 0
+    }
+}
+
+#personal-bank .banner-beneficios p {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 100;
+    width: 90%;
+    color: #edede8
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios p {
+        font-size: 17px;
+        width: 100%
+    }
+}
+
+#personal-bank .banner-beneficios .container .row .row .img-restaurantes {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap
+}
+
+#personal-bank .banner-beneficios .container .row .row .img-restaurantes .container-img {
+    padding-right: 14px;
+    margin-bottom: 30px
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .container .row .row .img-restaurantes {
+        justify-content: space-between
+    }
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .container .row .row {
+        margin-top: 25px
+    }
+
+    #personal-bank .banner-beneficios .container .row .row img + img {
+        margin-left: 18px
+    }
+}
+
+#personal-bank .banner-beneficios .container .row .row .columna-dos {
+    align-items: stretch
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .container .row .row .columna-dos {
+        align-items: center
+    }
+
+    #personal-bank .banner-beneficios .container .row .row .columna-dos .container-img {
+        flex-grow: 0 !important
+    }
+}
+
+#personal-bank .banner-beneficios .group-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 15px
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .group-row {
+        margin-bottom: 0
+    }
+}
+
+#personal-bank .banner-beneficios .group-row .container-img {
+    padding-right: 15px;
+    padding-left: 15px
+}
+
+#personal-bank .banner-beneficios .title-restaurantes {
+    font-family: ItauDisplay, sans-serif;
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 600;
+    color: #a59e88;
+    display: block
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .title-restaurantes {
+        display: none
+    }
+}
+
+#personal-bank .banner-beneficios .title-libreria {
+    margin-left: 20px
+}
+
+#personal-bank .banner-beneficios .group-img {
+    display: flex;
+    align-items: center
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .group-img {
+        display: inherit
+    }
+
+    #personal-bank .banner-beneficios .group-img .container-img {
+        padding: 0 15px
+    }
+}
+
+#personal-bank .banner-beneficios .group-tiendas {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between
+}
+
+#personal-bank .banner-beneficios .group-tiendas .container-img {
+    margin-bottom: 40px !important
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .group-tiendas {
+        display: initial
+    }
+}
+
+#personal-bank .banner-beneficios .group-librerias {
+    margin-left: 58px
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .group-librerias {
+        display: contents;
+        margin-left: 0
+    }
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .container-img {
+        flex-grow: 2
+    }
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios img {
+        margin: 0 auto 18px !important;
+        display: block
+    }
+}
+
+#personal-bank .banner-beneficios .img-banner-beneficios {
+    max-width: 80px;
+    max-height: 55px
+}
+
+#personal-bank .banner-beneficios .img-manzanar {
+    max-width: 90px
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .img-manzanar {
+        max-width: 97px
+    }
+}
+
+#personal-bank .banner-beneficios .airImg {
+    margin-left: 20px
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .airImg {
+        margin-left: 0
+    }
+}
+
+#personal-bank .banner-beneficios .img-gourmeat {
+    max-width: 100px
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .img-gourmeat {
+        max-width: 110px
+    }
+}
+
+#personal-bank .banner-beneficios .img-gourmeat-market {
+    max-width: 100px
+}
+
+#personal-bank .banner-beneficios .box-flex {
+    position: relative;
+    margin-left: 20px
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .box-flex {
+        flex-grow: 0;
+        margin-left: 0
+    }
+}
+
+#personal-bank .banner-beneficios .box-flex img {
+    max-width: 62px
+}
+
+#personal-bank .banner-beneficios .cartel-libros {
+    position: absolute;
+    left: 80;
+    top: 0;
+    font-family: ItauText, sans-serif;
+    font-size: 12px;
+    line-height: 18px;
+    color: #a59e88;
+    width: 104px;
+    display: inline-block;
+    padding: 0
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .banner-beneficios .cartel-libros {
+        transform: translateX(-50%);
+        bottom: -51px;
+        left: 150%
+    }
+}
+
+#personal-bank .banner-beneficios .col-md-8 {
+    display: flex;
+    align-items: flex-end;
+    margin-left: 15px
+}
+
+#personal-bank .soluciones {
+    background-color: #edede8;
+    position: relative;
+    overflow: hidden
+}
+
+#personal-bank .soluciones:before {
+    content: "";
+    position: absolute;
+    z-index: 5;
+    bottom: 0;
+    right: 0;
+    width: 500px;
+    height: 500px;
+    background-image: url(pattern.5f84bca0.png);
+    background-repeat: no-repeat;
+    background-position: 50%;
+    background-size: cover
+}
+
+#personal-bank .soluciones > .container {
+    position: relative;
+    z-index: 50;
+    padding-bottom: 120px;
+    max-width: 1140px
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .soluciones > .container {
+        padding-bottom: 60px;
+        padding-right: 0 !important
+    }
+}
+
+#personal-bank .soluciones .card {
+    background-color: #fff;
+    box-shadow: 0 8.44615px 16.8923px rgba(86, 80, 76, .04), 0 1.68923px 16.8923px rgba(86, 80, 76, .04), 0 1px 4px rgba(86, 80, 76, .04);
+    border-radius: 4px;
+    outline: 0;
+    text-decoration: none;
+    border: 0;
+    width: 100%;
+    display: block;
+    padding: 24px;
+    min-height: 425px;
+    transition: box-shadow .3s ease-in
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .soluciones .card {
+        margin-bottom: 30px;
+        min-height: auto
+    }
+}
+
+#personal-bank .soluciones .card * {
+    vertical-align: middle
+}
+
+#personal-bank .soluciones .card h4 {
+    font-family: ItauDisplay, sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 27px;
+    color: #4e3c22;
+    margin: 0 0 8px
+}
+
+#personal-bank .soluciones .card p {
+    color: #757575;
+    font-family: ItauText, sans-serif;
+    margin: 0
+}
+
+#personal-bank .soluciones .card .card-icon img {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 1rem
+}
+
+#personal-bank .soluciones .card .Icon {
+    font-weight: 400;
+    font-size: 40px;
+    color: #ec7000;
+    display: block;
+    margin-bottom: 15px
+}
+
+#personal-bank .soluciones .card .Icon.Icon--seta_right {
+    font-size: 14px;
+    color: #004480;
+    display: inline;
+    margin-left: 5px;
+    transition: color .3s ease-in
+}
+
+#personal-bank .videos {
+    background-color: #4e3c22;
+    position: relative;
+    overflow: hidden
+}
+
+#personal-bank .videos:before {
+    content: "";
+    position: absolute;
+    z-index: 5;
+    bottom: 0;
+    right: 0;
+    width: 1563px;
+    height: 917px;
+    background-image: url(pattern-video.2625db05.png);
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover
+}
+
+#personal-bank .videos > .container {
+    max-width: 1140px;
+    position: relative;
+    z-index: 50;
+    padding-top: 104px;
+    padding-bottom: 120px
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .videos > .container {
+        padding-right: 0 !important
+    }
+}
+
+@media (max-width:767.98px) {
+    #personal-bank .videos > .container {
+        max-width: 540px
+    }
+}
+
+#personal-bank .videos > .container h3 {
+    font-family: ItauDisplay, sans-serif;
+    font-weight: 300;
+    font-size: 32px;
+    line-height: 40px;
+    color: #e2b26a;
+    margin-bottom: 48px
+}
+
+@media (max-width:767.98px) {
+    #personal-bank .videos > .container h3 {
+        font-size: 24px;
+        line-height: 32px;
+        width: 323px;
+        margin-bottom: 28px
+    }
+}
+
+#personal-bank .videos > .container .card {
+    background: transparent;
+    overflow: hidden;
+    width: 100%;
+    height: auto
+}
+
+#personal-bank .videos > .container .card .image-container {
+    border-radius: 4px;
+    box-shadow: 0 8.44615px 16.8923px rgba(86, 80, 76, .04), 0 1.68923px 16.8923px rgba(86, 80, 76, .04), 0 1px 4px rgba(86, 80, 76, .04)
+}
+
+#personal-bank .videos > .container .card img {
+    border-radius: 4px;
+    width: 100%;
+    height: auto
+}
+
+#personal-bank .videos > .container .card h4 {
+    font-family: ItauDisplay, sans-serif;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 26px;
+    color: #edede8;
+    padding-top: 16px
+}
+
+#personal-bank .beneficios {
+    position: relative;
+    overflow: hidden;
+    background-color: #edede8
+}
+
+#personal-bank .beneficios .item {
+    text-align: center
+}
+
+#personal-bank .beneficios .item img {
+    width: 120px;
+    height: 120px;
+    margin: 20px auto;
+    border-radius: 50%;
+    box-shadow: 0 8.44615px 16.8923px rgba(86, 80, 76, .04), 0 1.68923px 16.8923px rgba(86, 80, 76, .04), 0 1px 4px rgba(86, 80, 76, .04)
+}
+
+#personal-bank .beneficios .item h4 {
+    color: #89837f;
+    font-weight: 600;
+    font-family: ItauDisplay, sans-serif;
+    font-size: 18px;
+    line-height: 26px
+}
+
+#personal-bank .beneficios .item p {
+    color: #89837f;
+    font-family: ItauText, sans-serif;
+    font-size: 16px;
+    line-height: 24px
+}
+
+#personal-bank .videos-inversiones {
+    background-color: #fff;
+    position: relative;
+    padding: 120px 0 230px
+}
+
+#personal-bank .videos-inversiones .bg-img1 {
+    content: "";
+    position: absolute;
+    top: -10px;
+    right: 45px;
+    width: 208.4px;
+    height: 259px;
+    background-repeat: no-repeat;
+    background-position: 50%;
+    background-size: cover
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .videos-inversiones .bg-img1 {
+        width: 180px;
+        height: 179px;
+        top: -14px;
+        right: -73px
+    }
+}
+
+#personal-bank .videos-inversiones .bg-img2 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 208.4px;
+    height: 259px;
+    background-repeat: no-repeat;
+    background-position: 50%;
+    background-size: cover
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .videos-inversiones .bg-img2 {
+        width: 140px;
+        height: auto;
+        bottom: -208px;
+        left: 0
+    }
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .videos-inversiones {
+        padding-top: 80px;
+        padding-bottom: 48px
+    }
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .videos-inversiones .row {
+        margin: -5px;
+        flex-direction: column-reverse
+    }
+}
+
+#personal-bank .videos-inversiones .consultas-icon {
+    width: 120px;
+    height: auto;
+    margin: 20px -20px -16px
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .videos-inversiones .consultas-icon {
+        margin-bottom: 10px;
+        margin-left: -24px;
+        width: 110px;
+        height: auto
+    }
+}
+
+#personal-bank .videos-inversiones h3 {
+    font-family: ItauDisplay, sans-serif;
+    font-weight: 300;
+    font-size: 32px;
+    line-height: 40px;
+    color: #4e3c22;
+    margin-bottom: 16px;
+    width: 80%
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .videos-inversiones h3 {
+        font-size: 22px;
+        line-height: 32px;
+        margin-top: -20px;
+        margin-bottom: 8px;
+        width: 100%
+    }
+}
+
+#personal-bank .videos-inversiones p {
+    font-family: ItauText, sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #89837f
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .videos-inversiones p {
+        font-size: 17px;
+        width: 96%;
+        margin-bottom: -60px
+    }
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .videos-inversiones .box-image {
+        padding-bottom: 24px
+    }
+}
+
+#personal-bank .videos-inversiones .img-video {
+    width: 466px;
+    height: 315px;
+    margin-left: 90px;
+    cursor: pointer
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .videos-inversiones .img-video {
+        padding-top: 60px;
+        margin-left: -3px;
+        width: 327px;
+        height: 220px
+    }
+}
+
+@media (max-width:767.98px) {
+    #personal-bank .videos-inversiones .img-video {
+        padding-top: 24px
+    }
+}
+
+#personal-bank .controls-slider-video {
+    display: none !important
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .controls-slider-video {
+        display: flex !important
+    }
+}
+
+#personal-bank .inversion-banner {
+    margin-bottom: -100px;
+    margin-top: -94px;
+    height: 188px;
+    box-shadow: 0 12px 24px rgba(153, 115, 49, .2);
+    background: linear-gradient(150.86deg, #d0a967 13.85%, #876632 90.12%);
+    border-radius: 4px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 56px;
+    overflow: hidden;
+    position: relative
+}
+
+#personal-bank .inversion-banner:before {
+    content: "";
+    background-repeat: no-repeat;
+    background-position: 80%;
+    background-size: 88%;
+    position: absolute;
+    left: -4%;
+    top: 0;
+    display: block;
+    height: 188px;
+    width: 353px
+}
+
+#personal-bank .inversion-banner__content {
+    margin-left: 15%;
+    position: relative;
+    z-index: 100
+}
+
+#personal-bank .inversion-banner__title {
+    font-family: ItauDisplay, sans-serif;
+    font-weight: 100;
+    font-size: 32px;
+    line-height: 40px;
+    color: #fff
+}
+
+#personal-bank .inversion-banner__copy {
+    font-family: ItauText, sans-serif;
+    font-weight: 100;
+    font-size: 16px;
+    line-height: 24px;
+    margin: 0
+}
+
+#personal-bank .inversion-banner__button {
+    background-color: #fff;
+    width: 220px;
+    height: 56px;
+    border-radius: 4px;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 19px;
+    font-weight: 700;
+    color: #231d19;
+    text-decoration: none
+}
+
+#personal-bank .inversion-banner__button:hover {
+    text-decoration: none
+}
+
+#personal-bank .inversion-banner img {
+    position: absolute;
+    margin-left: 56px;
+    width: 80px;
+    height: 80px
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .inversion-banner {
+        width: 100%;
+        height: 368px;
+        margin-top: 110px;
+        margin-bottom: -180px;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: 24px
+    }
+
+    #personal-bank .inversion-banner:before {
+        background-position: 150% bottom;
+        background-size: 100%;
+        height: 275px;
+        width: 291px;
+        left: 0;
+        top: -25px
+    }
+
+    #personal-bank .inversion-banner__title {
+        margin-bottom: 8px;
+        margin-left: -32px;
+        font-size: 24px;
+        line-height: 32px
+    }
+}
+
+@media (max-width:991.98px) and (width:360px) {
+    #personal-bank .inversion-banner__title {
+        margin-left: 10px
+    }
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .inversion-banner__copy {
+        font-size: 16px;
+        line-height: 24px;
+        margin-bottom: -15px;
+        margin-left: -32px;
+        max-width: 250px
+    }
+}
+
+@media (max-width:991.98px) and (width:360px) {
+    #personal-bank .inversion-banner__copy {
+        margin-left: 10px
+    }
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .inversion-banner__content {
+        margin-left: 35px
+    }
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .inversion-banner__button {
+        width: 100%;
+        margin-top: 2rem
+    }
+}
+
+@media (max-width:991.98px) {
+    #personal-bank .inversion-banner img {
+        top: 26px;
+        left: -30px
+    }
+}
+
+@media (width:360px) {
+    #personal-bank .inversion-banner__content {
+        margin-left: -10px
+    }
+}
+
+#personal-bank .contacto {
+    background-color: #edede8;
+    background-image: url(pattern-1.a8db49dc.png);
+    background-repeat: no-repeat;
+    background-position: 100% 0;
+    background-size: 25%;
+    padding: 230px 0 10px
+}
+
+@media (max-width:767.98px) {
+    #personal-bank .contacto {
+        padding: 280px 0 10px
+    }
+}
+
+#personal-bank .contacto p {
+    margin-top: 20px
+}
+
+@media (max-width:767.98px) {
+    #personal-bank .contacto p {
+        margin-top: 0
+    }
+}
+
+#personal-bank .contacto .social-links {
+    list-style: none;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row
+}
+
+@media screen and (max-width:992px) {
+    #personal-bank .contacto .social-links {
+        overflow-x: scroll;
+        margin-left: 5px
+    }
+}
+
+#personal-bank .contacto .social-links li {
+    text-align: center;
+    display: block;
+    width: 110px;
+    margin-top: 30px;
+    margin-right: 60px
+}
+
+#personal-bank .contacto .social-links li:last-child {
+    margin-right: 0
+}
+
+@media screen and (max-width:992px) {
+    #personal-bank .contacto .social-links li {
+        margin-top: 0;
+        margin-right: 40px
+    }
+}
+
+#personal-bank .contacto .social-links li .social-icon {
+    transition: box-shadow .3s ease, background-image .3s ease, color .3s ease;
+    color: #cc9048;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important
+}
+
+#personal-bank .contacto .social-links li:hover {
+    cursor: pointer
+}
+
+#personal-bank .contacto .social-links li:hover .social-icon {
+    background: #e2b26a;
+    box-shadow: 0 8px 24px rgba(174, 136, 62, .2);
+    color: #fff
+}
+
+#personal-bank .contacto .social-links li p {
+    font-family: ItauDisplay, sans-serif;
+    color: #56504c;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 12px
+}
+
+@media screen and (max-width:992px) {
+    #personal-bank .contacto .social-links li p {
+        width: 91px
+    }
+}
+
+#personal-bank .contacto .social-links li .social-icon {
+    background: #faf7f5;
+    border-radius: 50%;
+    height: 64px;
+    width: 64px;
+    display: block;
+    padding: 21px 0;
+    margin: 0 auto
+}
+
+#personal-bank .contacto .social-links li .social-icon.tel {
+    padding: 15px 0
+}
+
+#personal-bank .contacto .texto-BCU {
+    margin-top: 84px;
+    color: #89837f;
+    font-family: ItauText, sans-serif;
+    font-weight: 150;
+    font-size: 14px;
+    line-height: 24px
+}
+
+@media (max-width:767.98px) {
+    #personal-bank .contacto .texto-BCU {
+        margin-top: 40px;
+        color: #89837f;
+        font-family: ItauText, sans-serif;
+        text-align: start;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 20px
+    }
+}
+
+#personal-bank .contacto .link-texto {
+    text-decoration: none;
+    font-family: ItauText, sans-serif;
+    color: #007ab7
+}
+
+@media (max-width:767.98px) {
+    #personal-bank .contacto .link-texto {
+        text-decoration: none;
+        color: #007ab7
+    }
+}
+
+#personal-bank .arrow {
+    cursor: pointer;
+    border-radius: 50%;
+    border: 0;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    outline: none;
+    background-color: transparent;
+    transition: box-shadow .35s ease, color .35s ease;
+    color: #89837f
+}
+
+#personal-bank .arrow:hover {
+    background-color: #fff;
+    box-shadow: 0 8.44615px 16.8923px rgba(86, 80, 76, .04), 0 1.68923px 16.8923px rgba(86, 80, 76, .04), 0 1px 4px rgba(86, 80, 76, .04);
+    color: #cc9048
+}
+
+#personal-bank .arrow:disabled {
+    pointer-events: none;
+    opacity: .25
+}
+
+#personal-bank .slider-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2rem
+}
+
+#personal-bank .slider-controls > * + * {
+    margin-left: 1em
+}
+
+#personal-bank .slider-controls > span[data-slider] {
+    font-size: 20px;
+    font-weight: 300;
+    color: #252220;
+    width: 21px;
+    text-align: center
+}
+
+#personal-bank .namber-video {
+    font-size: 20px;
+    font-weight: 300;
+    color: #a59e88 !important;
+    width: 21px;
+    text-align: center
+}
+
+#personal-bank .slider-controls span[data-slider=current-video] {
+    color: #edede8 !important
+}
+
+#personal-bank .inversiones {
+    display: none
+}
+
+@media (max-width:767.98px) {
+    #personal-bank .inversiones {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 2rem
+    }
+
+    #personal-bank .inversiones > * + * {
+        margin-left: 1em
+    }
+
+    #personal-bank .inversiones > span[data-slider] {
+        font-size: 20px;
+        font-weight: 300;
+        color: #252220;
+        width: 21px;
+        text-align: center
+    }
+}
+
+#personal-bank .progress {
+    width: 70px;
+    height: 2px;
+    background-color: #d6d0cc;
+    position: relative
+}
+
+#personal-bank .progress .progress-track {
+    transition: left .25s ease;
+    content: "";
+    width: 45px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 4px;
+    background-color: #cc9048
+}
+
+@media screen and (max-width:768px) {
+    #personal-bank .progress .progress-track {
+        width: 17.6667px !important
+    }
+}
+
+#personal-bank .owl-carousel {
+    position: relative;
+    z-index: 10
+}
+
+#personal-bank .owl-carousel .owl-stage {
+    display: flex
+}
+
+#personal-bank .owl-carousel .owl-item > div,
+#personal-bank .owl-carousel .owl-item > div > .card {
+    width: auto;
+    height: 100%;
+    max-height: 500px;
+    margin-left: 1px
+}
+
+@media (max-width:991.98px) {
+
+    #personal-bank .owl-carousel .owl-item > div,
+    #personal-bank .owl-carousel .owl-item > div > .card {
+        width: 270px
+    }
+}
+
+#personal-bank div .owl-item {
+    width: 270px !important
+}
+
+@media (max-width:991.98px) {
+    #personal-bank #owl-video .owl-item {
+        width: 100% !important
+    }
+
+    #personal-bank #owl-video .owl-item .owl-video-wrapper {
+        margin: 0 auto
+    }
+}
+
+#personal-bank .owl-item {
+    background-color: transparent !important
+}
+
+.btn-pdf {
+    color: #007ab7 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(-10px)
+}
+
+.btn-pdf svg {
+    margin-left: 5px
+}
+
+.article1 div:first-child {
+    background-image: url(article-1.71cdbbe5.jpg)
+}
+
+.article2 div:first-child {
+    background-image: url(article-2.cfe59409.jpg)
+}
+
+.article3 div:first-child {
+    background-image: url(article-3.994e1d91.jpg)
+}
+
+.article4 div:first-child {
+    background-image: url(article-4.ad3137a4.jpg)
+}
